@@ -1,1193 +1,6 @@
 {
- "generado": "2026-11-01T11:57:07",
+ "generado": "2026-11-16T13:52:12",
  "carreras": [
-  {
-   "id": "560cb149c6ff",
-   "nombre": "Cursa de les caves - 10K",
-   "modalidad": "10k",
-   "fecha": "2026-11-01",
-   "fecha_confirmada": false,
-   "ciudad": "Lavern",
-   "provincia": "Barcelona",
-   "ccaa": "Cataluña",
-   "lat": 41.3905875,
-   "lng": 1.7710504,
-   "precio": null,
-   "precio_texto": null,
-   "web_oficial": null,
-   "ubicacion_aproximada": false,
-   "fuentes": [
-    {
-     "nombre": "carreraspopulares",
-     "url": "https://carreraspopulares.com/carrera/cursa-de-les-caves"
-    }
-   ],
-   "nivel_validacion": "por_verificar",
-   "ultima_comprobacion": "2026-10-20"
-  },
-  {
-   "id": "3f9ff9b50fa2",
-   "nombre": "Media Maratón Ciudad de Huelva - 5K",
-   "modalidad": "5k",
-   "fecha": "2026-11-01",
-   "fecha_confirmada": true,
-   "ciudad": "Huelva",
-   "provincia": "Huelva",
-   "ccaa": "Andalucía",
-   "lat": 37.26638,
-   "lng": -6.94004,
-   "precio": null,
-   "precio_texto": null,
-   "web_oficial": "https://21kciudaddehuelva.es/",
-   "ubicacion_aproximada": false,
-   "fuentes": [
-    {
-     "nombre": "finishers",
-     "url": "https://www.finishers.com/event/media-maraton-ciudad-de-huelva"
-    }
-   ],
-   "nivel_validacion": "confirmada_web_oficial",
-   "ultima_comprobacion": "2026-11-01",
-   "web_estado": "activa"
-  },
-  {
-   "id": "fe7d2f445929",
-   "nombre": "Media Maratón Huelva 21K 2026",
-   "modalidad": "medio_maraton",
-   "fecha": "2026-11-01",
-   "fecha_confirmada": true,
-   "ciudad": null,
-   "provincia": "Huelva",
-   "ccaa": "Andalucía",
-   "lat": 37.2575874,
-   "lng": -6.9484945,
-   "precio": 3,
-   "precio_texto": "desde 3 €",
-   "web_oficial": null,
-   "ubicacion_aproximada": true,
-   "fuentes": [
-    {
-     "nombre": "runnea",
-     "url": "https://www.runnea.com/carreras-populares/media-maraton-huelva-21k/"
-    }
-   ],
-   "nivel_validacion": "confirmada_organizacion",
-   "ultima_comprobacion": "2026-09-16"
-  },
-  {
-   "id": "8c6899f2706e",
-   "nombre": "Menorca Half Marathon",
-   "modalidad": "medio_maraton",
-   "fecha": "2026-11-01",
-   "fecha_confirmada": true,
-   "ciudad": "Minorca",
-   "provincia": "Illes Balears",
-   "ccaa": "Illes Balears",
-   "lat": 39.9991163,
-   "lng": 3.8389047,
-   "precio": null,
-   "precio_texto": null,
-   "web_oficial": "https://mitjamenorca.com/?page_id=186&lang=es",
-   "ubicacion_aproximada": false,
-   "fuentes": [
-    {
-     "nombre": "finishers",
-     "url": "https://www.finishers.com/event/menorca-half-marathon"
-    }
-   ],
-   "nivel_validacion": "confirmada_web_oficial",
-   "ultima_comprobacion": "2026-11-01",
-   "web_estado": "activa"
-  },
-  {
-   "id": "24c75205fea9",
-   "nombre": "Menorca Half Marathon - 10K",
-   "modalidad": "10k",
-   "fecha": "2026-11-01",
-   "fecha_confirmada": true,
-   "ciudad": "Minorca",
-   "provincia": "Illes Balears",
-   "ccaa": "Illes Balears",
-   "lat": 39.9991163,
-   "lng": 3.8389047,
-   "precio": null,
-   "precio_texto": null,
-   "web_oficial": "https://mitjamenorca.com/?page_id=186&lang=es",
-   "ubicacion_aproximada": false,
-   "fuentes": [
-    {
-     "nombre": "finishers",
-     "url": "https://www.finishers.com/event/menorca-half-marathon"
-    }
-   ],
-   "nivel_validacion": "confirmada_web_oficial",
-   "ultima_comprobacion": "2026-11-01",
-   "web_estado": "activa"
-  },
-  {
-   "id": "66b6bbbc672b",
-   "nombre": "Sem-Marathon de Jaén - 10K",
-   "modalidad": "10k",
-   "fecha": "2026-11-01",
-   "fecha_confirmada": false,
-   "ciudad": "Jaén",
-   "provincia": "Jaén",
-   "ccaa": "Andalucía",
-   "lat": 37.7795941,
-   "lng": -3.784905699999999,
-   "precio": null,
-   "precio_texto": null,
-   "web_oficial": "https://jaenciudaddelatletismo.es/",
-   "ubicacion_aproximada": false,
-   "fuentes": [
-    {
-     "nombre": "finishers",
-     "url": "https://www.finishers.com/event/sem-marathon-de-jaen"
-    }
-   ],
-   "nivel_validacion": "fecha_estimada",
-   "ultima_comprobacion": "2026-10-16",
-   "web_estado": "activa_sin_fecha"
-  },
-  {
-   "id": "e3726285036c",
-   "nombre": "Sem-Marathon de Jaén - Media maratón",
-   "modalidad": "medio_maraton",
-   "fecha": "2026-11-01",
-   "fecha_confirmada": false,
-   "ciudad": "Jaén",
-   "provincia": "Jaén",
-   "ccaa": "Andalucía",
-   "lat": 37.7795941,
-   "lng": -3.784905699999999,
-   "precio": null,
-   "precio_texto": null,
-   "web_oficial": "https://jaenciudaddelatletismo.es/",
-   "ubicacion_aproximada": false,
-   "fuentes": [
-    {
-     "nombre": "finishers",
-     "url": "https://www.finishers.com/event/sem-marathon-de-jaen"
-    }
-   ],
-   "nivel_validacion": "fecha_estimada",
-   "ultima_comprobacion": "2026-10-16",
-   "web_estado": "activa_sin_fecha"
-  },
-  {
-   "id": "77fb0c694a73",
-   "nombre": "Mitja Sant Cugat - 5K",
-   "modalidad": "5k",
-   "fecha": "2026-11-03",
-   "fecha_confirmada": false,
-   "ciudad": "Sant Cugat del Vallès",
-   "provincia": "Barcelona",
-   "ccaa": "Cataluña",
-   "lat": 41.4720702,
-   "lng": 2.0865154,
-   "precio": null,
-   "precio_texto": null,
-   "web_oficial": "https://mitjamaratosantcugat.com/",
-   "ubicacion_aproximada": false,
-   "fuentes": [
-    {
-     "nombre": "finishers",
-     "url": "https://www.finishers.com/event/mitja-sant-cugat"
-    }
-   ],
-   "nivel_validacion": "fecha_estimada",
-   "ultima_comprobacion": "2026-10-16",
-   "web_estado": "activa_sin_fecha"
-  },
-  {
-   "id": "82a76916f197",
-   "nombre": "Mitja Sant Cugat - 10K",
-   "modalidad": "10k",
-   "fecha": "2026-11-03",
-   "fecha_confirmada": false,
-   "ciudad": "Sant Cugat del Vallès",
-   "provincia": "Barcelona",
-   "ccaa": "Cataluña",
-   "lat": 41.4720702,
-   "lng": 2.0865154,
-   "precio": null,
-   "precio_texto": null,
-   "web_oficial": "https://mitjamaratosantcugat.com/",
-   "ubicacion_aproximada": false,
-   "fuentes": [
-    {
-     "nombre": "finishers",
-     "url": "https://www.finishers.com/event/mitja-sant-cugat"
-    }
-   ],
-   "nivel_validacion": "fecha_estimada",
-   "ultima_comprobacion": "2026-10-16",
-   "web_estado": "activa_sin_fecha"
-  },
-  {
-   "id": "b68a82e22951",
-   "nombre": "10K Popular de Naquera",
-   "modalidad": "10k",
-   "fecha": "2026-11-07",
-   "fecha_confirmada": false,
-   "ciudad": "Náquera",
-   "provincia": "Valencia",
-   "ccaa": "Comunitat Valenciana",
-   "lat": 39.6598817,
-   "lng": -0.4268889,
-   "precio": null,
-   "precio_texto": null,
-   "web_oficial": null,
-   "ubicacion_aproximada": false,
-   "fuentes": [
-    {
-     "nombre": "carreraspopulares",
-     "url": "https://carreraspopulares.com/carrera/10k-naquera"
-    }
-   ],
-   "nivel_validacion": "por_verificar",
-   "ultima_comprobacion": "2026-10-20"
-  },
-  {
-   "id": "2adcab79190d",
-   "nombre": "Binter Nightrun las Palmas de - 10K",
-   "modalidad": "10k",
-   "fecha": "2026-11-07",
-   "fecha_confirmada": false,
-   "ciudad": "Las Palmas",
-   "provincia": "Las Palmas",
-   "ccaa": "Canarias",
-   "lat": 28.1288694,
-   "lng": -15.4349015,
-   "precio": null,
-   "precio_texto": null,
-   "web_oficial": null,
-   "ubicacion_aproximada": false,
-   "fuentes": [
-    {
-     "nombre": "carreraspopulares",
-     "url": "https://carreraspopulares.com/carrera/binter-nightrun-las-palmas-de-gran-canaria"
-    }
-   ],
-   "nivel_validacion": "por_verificar",
-   "ultima_comprobacion": "2026-10-20"
-  },
-  {
-   "id": "a083599ad8da",
-   "nombre": "Extreme OCR Telde",
-   "modalidad": "obstaculos",
-   "fecha": "2026-11-07",
-   "fecha_confirmada": true,
-   "ciudad": "Telde",
-   "provincia": "Las Palmas",
-   "ccaa": "Canarias",
-   "lat": 27.9984538,
-   "lng": -15.4166761,
-   "precio": null,
-   "precio_texto": null,
-   "web_oficial": "https://tripasioneventos.com/en/event/extreme-2/",
-   "ubicacion_aproximada": false,
-   "fuentes": [
-    {
-     "nombre": "organizador_oficial",
-     "url": "https://tripasioneventos.com/en/event/extreme-2/"
-    },
-    {
-     "nombre": "running.life_lead",
-     "url": "https://running.life/carreras-obstaculos/espana"
-    }
-   ],
-   "nivel_validacion": "confirmada_web_oficial",
-   "ultima_comprobacion": "2026-09-25",
-   "web_estado": "activa"
-  },
-  {
-   "id": "cd04fa7a20e7",
-   "nombre": "Marató Dels Dements",
-   "modalidad": "maraton",
-   "fecha": "2026-11-07",
-   "fecha_confirmada": false,
-   "ciudad": "Eslida",
-   "provincia": "Castellón",
-   "ccaa": "Comunitat Valenciana",
-   "lat": 39.8794321,
-   "lng": -0.3079326,
-   "precio": null,
-   "precio_texto": null,
-   "web_oficial": null,
-   "ubicacion_aproximada": false,
-   "fuentes": [
-    {
-     "nombre": "carreraspopulares",
-     "url": "https://carreraspopulares.com/carrera/marato-dels-dements"
-    }
-   ],
-   "nivel_validacion": "por_verificar",
-   "ultima_comprobacion": "2026-10-20"
-  },
-  {
-   "id": "5d7b3305ffa5",
-   "nombre": "Marató dels Dements 2026",
-   "modalidad": "maraton",
-   "fecha": "2026-11-07",
-   "fecha_confirmada": true,
-   "ciudad": "Eslida",
-   "provincia": "Castellón",
-   "ccaa": "Comunitat Valenciana",
-   "lat": 39.8794321,
-   "lng": -0.3079326,
-   "precio": 19,
-   "precio_texto": "desde 19 €",
-   "web_oficial": "https://www.maratodelsdements.com/",
-   "ubicacion_aproximada": false,
-   "fuentes": [
-    {
-     "nombre": "carreraspopulares",
-     "url": "https://carreraspopulares.com/carrera/marato-dels-dements"
-    },
-    {
-     "nombre": "runnea",
-     "url": "https://www.runnea.com/carreras-populares/marato-dels-dements/"
-    }
-   ],
-   "nivel_validacion": "confirmada_organizacion",
-   "ultima_comprobacion": "2026-10-16",
-   "web_estado": "activa_sin_fecha"
-  },
-  {
-   "id": "50b575bd535e",
-   "nombre": "10K de Moratalaz",
-   "modalidad": "10k",
-   "fecha": "2026-11-08",
-   "fecha_confirmada": false,
-   "ciudad": "Madrid",
-   "provincia": "Madrid",
-   "ccaa": "Comunidad de Madrid",
-   "lat": 40.4237276,
-   "lng": -3.6899043,
-   "precio": null,
-   "precio_texto": null,
-   "web_oficial": null,
-   "ubicacion_aproximada": false,
-   "fuentes": [
-    {
-     "nombre": "carreraspopulares",
-     "url": "https://carreraspopulares.com/carrera/10k-de-moratalaz"
-    }
-   ],
-   "nivel_validacion": "por_verificar",
-   "ultima_comprobacion": "2026-10-20"
-  },
-  {
-   "id": "2baa374b6bca",
-   "nombre": "31 Mitja Marató Ciutat de Gandia",
-   "modalidad": "medio_maraton",
-   "fecha": "2026-11-08",
-   "fecha_confirmada": true,
-   "ciudad": "Gandia",
-   "provincia": "Valencia",
-   "ccaa": "Comunitat Valenciana",
-   "lat": 38.968032,
-   "lng": -0.1844671,
-   "precio": null,
-   "precio_texto": null,
-   "web_oficial": "https://mitjagandia.org/",
-   "ubicacion_aproximada": false,
-   "fuentes": [
-    {
-     "nombre": "carreraspopulares",
-     "url": "https://carreraspopulares.com/carrera/mitja-marato-gandia"
-    },
-    {
-     "nombre": "finishers",
-     "url": "https://www.finishers.com/event/gandia-half-marathon"
-    }
-   ],
-   "nivel_validacion": "confirmada_web_oficial",
-   "ultima_comprobacion": "2026-11-01",
-   "web_estado": "activa"
-  },
-  {
-   "id": "1dd42a0f6037",
-   "nombre": "49 Media Maratón Popular de Moratalaz",
-   "modalidad": "medio_maraton",
-   "fecha": "2026-11-08",
-   "fecha_confirmada": true,
-   "ciudad": "Madrid",
-   "provincia": "Madrid",
-   "ccaa": "Comunidad de Madrid",
-   "lat": 40.4237276,
-   "lng": -3.6899043,
-   "precio": null,
-   "precio_texto": null,
-   "web_oficial": "https://aamoratalaz.com/inscripciones",
-   "ubicacion_aproximada": false,
-   "fuentes": [
-    {
-     "nombre": "carreraspopulares",
-     "url": "https://carreraspopulares.com/carrera/media-maraton-popular-de-moratalaz"
-    },
-    {
-     "nombre": "deporticket",
-     "url": "https://www.deporticket.com/"
-    },
-    {
-     "nombre": "reglamento oficial (PDF)",
-     "url": "https://deporticket.blob.core.windows.net/deporticket/26-reglamento/261108-49a-media-maraton-de-moratalaz-reglamento.pdf"
-    }
-   ],
-   "nivel_validacion": "confirmada_organizacion",
-   "ultima_comprobacion": "2026-10-16",
-   "web_estado": "activa_sin_fecha"
-  },
-  {
-   "id": "a6953110b70c",
-   "nombre": "Cursa Bombers 2026 - 10K",
-   "modalidad": "10k",
-   "fecha": "2026-11-08",
-   "fecha_confirmada": true,
-   "ciudad": null,
-   "provincia": "Barcelona",
-   "ccaa": "Cataluña",
-   "lat": 41.5416784,
-   "lng": 2.1046411,
-   "precio": 16,
-   "precio_texto": "desde 16 €",
-   "web_oficial": "https://cursadebombers.barcelona/es/",
-   "ubicacion_aproximada": true,
-   "fuentes": [
-    {
-     "nombre": "runnea",
-     "url": "https://www.runnea.com/carreras-populares/cursa-bombers/"
-    }
-   ],
-   "nivel_validacion": "confirmada_web_oficial",
-   "ultima_comprobacion": "2026-11-01",
-   "web_estado": "activa",
-   "ultimo_intento_tecnico": "2026-10-20"
-  },
-  {
-   "id": "7b241a544c6d",
-   "nombre": "Cursa Bombers Barcelona - 10K",
-   "modalidad": "10k",
-   "fecha": "2026-11-08",
-   "fecha_confirmada": false,
-   "ciudad": "Barcelona",
-   "provincia": "Barcelona",
-   "ccaa": "Cataluña",
-   "lat": 41.3825802,
-   "lng": 2.177073,
-   "precio": null,
-   "precio_texto": null,
-   "web_oficial": null,
-   "ubicacion_aproximada": false,
-   "fuentes": [
-    {
-     "nombre": "carreraspopulares",
-     "url": "https://carreraspopulares.com/carrera/cursa-bombers-barcelona"
-    }
-   ],
-   "nivel_validacion": "por_verificar",
-   "ultima_comprobacion": "2026-10-20"
-  },
-  {
-   "id": "ed38811648bd",
-   "nombre": "Fuengirola Half Marathon - 5K",
-   "modalidad": "5k",
-   "fecha": "2026-11-08",
-   "fecha_confirmada": false,
-   "ciudad": "Fuengirola",
-   "provincia": "Málaga",
-   "ccaa": "Andalucía",
-   "lat": 36.53998,
-   "lng": -4.62473,
-   "precio": null,
-   "precio_texto": null,
-   "web_oficial": "https://www.fuengirola.es/evento/vii-media-maraton-ciudad-de-fuengirola-2024/",
-   "ubicacion_aproximada": false,
-   "fuentes": [
-    {
-     "nombre": "finishers",
-     "url": "https://www.finishers.com/event/fuengirola-half-marathon"
-    }
-   ],
-   "nivel_validacion": "fecha_estimada",
-   "ultima_comprobacion": "2026-10-16",
-   "ultimo_intento_tecnico": "2026-11-01",
-   "web_estado": "caida"
-  },
-  {
-   "id": "4ee2575a983c",
-   "nombre": "Fuengirola Half Marathon",
-   "modalidad": "medio_maraton",
-   "fecha": "2026-11-08",
-   "fecha_confirmada": false,
-   "ciudad": "Fuengirola",
-   "provincia": "Málaga",
-   "ccaa": "Andalucía",
-   "lat": 36.53998,
-   "lng": -4.62473,
-   "precio": null,
-   "precio_texto": null,
-   "web_oficial": "https://www.fuengirola.es/evento/vii-media-maraton-ciudad-de-fuengirola-2024/",
-   "ubicacion_aproximada": false,
-   "fuentes": [
-    {
-     "nombre": "finishers",
-     "url": "https://www.finishers.com/event/fuengirola-half-marathon"
-    }
-   ],
-   "nivel_validacion": "fecha_estimada",
-   "ultima_comprobacion": "2026-10-16",
-   "ultimo_intento_tecnico": "2026-11-01",
-   "web_estado": "caida"
-  },
-  {
-   "id": "4f15ee94afd2",
-   "nombre": "Gandía Half Marathon & 10K",
-   "modalidad": "10k",
-   "fecha": "2026-11-08",
-   "fecha_confirmada": true,
-   "ciudad": "Gandia",
-   "provincia": "Valencia",
-   "ccaa": "Comunitat Valenciana",
-   "lat": 38.968032,
-   "lng": -0.1844671,
-   "precio": null,
-   "precio_texto": null,
-   "web_oficial": "https://mitjagandia.org/",
-   "ubicacion_aproximada": false,
-   "fuentes": [
-    {
-     "nombre": "carreraspopulares",
-     "url": "https://carreraspopulares.com/carrera/10k-ciutat-de-gandia"
-    },
-    {
-     "nombre": "finishers",
-     "url": "https://www.finishers.com/event/gandia-half-marathon"
-    }
-   ],
-   "nivel_validacion": "confirmada_web_oficial",
-   "ultima_comprobacion": "2026-11-01",
-   "web_estado": "activa"
-  },
-  {
-   "id": "1f7699c9b84c",
-   "nombre": "Gran Carrera del Mediterraneo 2026 - Media maratón",
-   "modalidad": "medio_maraton",
-   "fecha": "2026-11-08",
-   "fecha_confirmada": true,
-   "ciudad": "Alicante",
-   "provincia": "Alicante",
-   "ccaa": "Comunitat Valenciana",
-   "lat": 38.3459963,
-   "lng": -0.4906855,
-   "precio": 19,
-   "precio_texto": "desde 19 €",
-   "web_oficial": "https://www.lagrancarreradelmediterraneo21k.com/en/v-gran-carrera-del-mediterraneo-21k/",
-   "ubicacion_aproximada": false,
-   "fuentes": [
-    {
-     "nombre": "finishers",
-     "url": "https://www.finishers.com/event/the-grand-mediterranean-21k-run"
-    },
-    {
-     "nombre": "runnea",
-     "url": "https://www.runnea.com/carreras-populares/gran-carrera-del-mediterraneo/"
-    }
-   ],
-   "nivel_validacion": "confirmada_web_oficial",
-   "ultima_comprobacion": "2026-11-01",
-   "web_estado": "activa"
-  },
-  {
-   "id": "3a79ccd6fc6f",
-   "nombre": "Malaga Marathon",
-   "modalidad": "maraton",
-   "fecha": "2026-11-08",
-   "fecha_confirmada": true,
-   "ciudad": "Málaga",
-   "provincia": "Málaga",
-   "ccaa": "Andalucía",
-   "lat": 36.721261,
-   "lng": -4.4212655,
-   "precio": 12,
-   "precio_texto": "desde 12 €",
-   "web_oficial": "https://www.generalimaratonmalaga.com/marathon-malaga-en/",
-   "ubicacion_aproximada": false,
-   "fuentes": [
-    {
-     "nombre": "finishers",
-     "url": "https://www.finishers.com/event/malaga-marathon"
-    },
-    {
-     "nombre": "runnea",
-     "url": "https://www.runnea.com/carreras-populares/maraton-malaga/"
-    }
-   ],
-   "nivel_validacion": "confirmada_web_oficial",
-   "ultima_comprobacion": "2026-11-01",
-   "web_estado": "activa"
-  },
-  {
-   "id": "a1e206febbd2",
-   "nombre": "Malaga Marathon - Media maratón",
-   "modalidad": "medio_maraton",
-   "fecha": "2026-11-08",
-   "fecha_confirmada": true,
-   "ciudad": "Málaga",
-   "provincia": "Málaga",
-   "ccaa": "Andalucía",
-   "lat": 36.721261,
-   "lng": -4.4212655,
-   "precio": null,
-   "precio_texto": null,
-   "web_oficial": "https://www.generalimaratonmalaga.com/marathon-malaga-en/",
-   "ubicacion_aproximada": false,
-   "fuentes": [
-    {
-     "nombre": "finishers",
-     "url": "https://www.finishers.com/event/malaga-marathon"
-    }
-   ],
-   "nivel_validacion": "confirmada_web_oficial",
-   "ultima_comprobacion": "2026-11-01",
-   "web_estado": "activa"
-  },
-  {
-   "id": "e43d55516962",
-   "nombre": "Media Maratón Ciudad de Cádiz 2026",
-   "modalidad": "medio_maraton",
-   "fecha": "2026-11-08",
-   "fecha_confirmada": true,
-   "ciudad": null,
-   "provincia": "Cádiz",
-   "ccaa": "Andalucía",
-   "lat": 36.5297438,
-   "lng": -6.2928976,
-   "precio": 10,
-   "precio_texto": "desde 10 €",
-   "web_oficial": "https://mediamaratonciudaddecadiz.com/",
-   "ubicacion_aproximada": true,
-   "fuentes": [
-    {
-     "nombre": "runnea",
-     "url": "https://www.runnea.com/carreras-populares/media-maraton-cadiz/"
-    }
-   ],
-   "nivel_validacion": "confirmada_web_oficial",
-   "ultima_comprobacion": "2026-10-20",
-   "web_estado": "activa_sin_fecha"
-  },
-  {
-   "id": "bdf9b31e3064",
-   "nombre": "Mitja marató & 10 K de Gandía",
-   "modalidad": "10k",
-   "fecha": "2026-11-08",
-   "fecha_confirmada": true,
-   "ciudad": "Gandia",
-   "provincia": "Valencia",
-   "ccaa": "Comunitat Valenciana",
-   "lat": 38.968032,
-   "lng": -0.1844671,
-   "precio": null,
-   "precio_texto": null,
-   "web_oficial": "https://mitjagandia.org/",
-   "ubicacion_aproximada": false,
-   "fuentes": [
-    {
-     "nombre": "carreraspopulares",
-     "url": "https://carreraspopulares.com/carrera/10k-ciutat-de-gandia"
-    },
-    {
-     "nombre": "finishers",
-     "url": "https://www.finishers.com/event/gandia-half-marathon"
-    }
-   ],
-   "nivel_validacion": "confirmada_web_oficial",
-   "ultima_comprobacion": "2026-11-01",
-   "web_estado": "activa"
-  },
-  {
-   "id": "d826813212ef",
-   "nombre": "Supera't Alcoy",
-   "modalidad": "obstaculos",
-   "fecha": "2026-11-08",
-   "fecha_confirmada": true,
-   "ciudad": "Alcoy",
-   "provincia": "Alicante",
-   "ccaa": "Comunitat Valenciana",
-   "lat": 38.6982348,
-   "lng": -0.4747619,
-   "precio": null,
-   "precio_texto": null,
-   "web_oficial": "https://web.rockthesport.com/es/event/superat-2026",
-   "ubicacion_aproximada": false,
-   "fuentes": [
-    {
-     "nombre": "plataforma_inscripcion",
-     "url": "https://web.rockthesport.com/es/event/superat-2026"
-    },
-    {
-     "nombre": "running.life_lead",
-     "url": "https://running.life/carreras-obstaculos/espana"
-    }
-   ],
-   "nivel_validacion": "confirmada_web_oficial",
-   "ultima_comprobacion": "2026-11-01",
-   "web_estado": "activa"
-  },
-  {
-   "id": "cbced6a9502b",
-   "nombre": "The Grand Mediterranean 21K Run",
-   "modalidad": "medio_maraton",
-   "fecha": "2026-11-08",
-   "fecha_confirmada": true,
-   "ciudad": "Alicante",
-   "provincia": "Alicante",
-   "ccaa": "Comunitat Valenciana",
-   "lat": 38.3459963,
-   "lng": -0.4906855,
-   "precio": null,
-   "precio_texto": null,
-   "web_oficial": "https://www.lagrancarreradelmediterraneo21k.com/en/v-gran-carrera-del-mediterraneo-21k/",
-   "ubicacion_aproximada": false,
-   "fuentes": [
-    {
-     "nombre": "finishers",
-     "url": "https://www.finishers.com/event/the-grand-mediterranean-21k-run"
-    }
-   ],
-   "nivel_validacion": "confirmada_web_oficial",
-   "ultima_comprobacion": "2026-11-01",
-   "web_estado": "activa"
-  },
-  {
-   "id": "c7fc3fdc6cd2",
-   "nombre": "The Great Mediterranean Race 21K",
-   "modalidad": "medio_maraton",
-   "fecha": "2026-11-08",
-   "fecha_confirmada": true,
-   "ciudad": "Alicante",
-   "provincia": "Alicante",
-   "ccaa": "Comunitat Valenciana",
-   "lat": 38.3459963,
-   "lng": -0.4906855,
-   "precio": null,
-   "precio_texto": null,
-   "web_oficial": "https://www.lagrancarreradelmediterraneo21k.com/en/v-gran-carrera-del-mediterraneo-21k/",
-   "ubicacion_aproximada": false,
-   "fuentes": [
-    {
-     "nombre": "finishers",
-     "url": "https://www.finishers.com/event/the-grand-mediterranean-21k-run"
-    }
-   ],
-   "nivel_validacion": "confirmada_web_oficial",
-   "ultima_comprobacion": "2026-11-01",
-   "web_estado": "activa"
-  },
-  {
-   "id": "fa09d955633e",
-   "nombre": "Trofeo Marathon de Campo A Través",
-   "modalidad": "maraton",
-   "fecha": "2026-11-08",
-   "fecha_confirmada": false,
-   "ciudad": "Madrid",
-   "provincia": "Madrid",
-   "ccaa": "Comunidad de Madrid",
-   "lat": 40.4237276,
-   "lng": -3.6899043,
-   "precio": null,
-   "precio_texto": null,
-   "web_oficial": null,
-   "ubicacion_aproximada": false,
-   "fuentes": [
-    {
-     "nombre": "carreraspopulares",
-     "url": "https://carreraspopulares.com/carrera/trofeo-marathon-de-campo-a-traves"
-    }
-   ],
-   "nivel_validacion": "por_verificar",
-   "ultima_comprobacion": "2026-10-20"
-  },
-  {
-   "id": "932775ffcc33",
-   "nombre": "Xii Media Maratón Ávila Monumental y 10K",
-   "modalidad": "10k",
-   "fecha": "2026-11-08",
-   "fecha_confirmada": false,
-   "ciudad": "Ávila",
-   "provincia": "Ávila",
-   "ccaa": "Castilla y León",
-   "lat": 40.65724,
-   "lng": -4.69951,
-   "precio": null,
-   "precio_texto": null,
-   "web_oficial": "http://www.mmavilamonumental.com/web/presentacion",
-   "ubicacion_aproximada": false,
-   "fuentes": [
-    {
-     "nombre": "carreraspopulares",
-     "url": "https://carreraspopulares.com/carrera/media-maraton-avila-monumental"
-    },
-    {
-     "nombre": "finishers",
-     "url": "https://www.finishers.com/event/avila-half-marathon"
-    }
-   ],
-   "nivel_validacion": "fecha_estimada",
-   "ultima_comprobacion": "2026-10-20",
-   "web_estado": "activa_sin_fecha"
-  },
-  {
-   "id": "5b9b4208ee89",
-   "nombre": "Xii Media Maratón Ávila Monumental y 10K",
-   "modalidad": "medio_maraton",
-   "fecha": "2026-11-08",
-   "fecha_confirmada": true,
-   "ciudad": "Ávila",
-   "provincia": "Ávila",
-   "ccaa": "Castilla y León",
-   "lat": 40.65724,
-   "lng": -4.69951,
-   "precio": 3,
-   "precio_texto": "desde 3 €",
-   "web_oficial": "http://www.mmavilamonumental.com/web/presentacion",
-   "ubicacion_aproximada": false,
-   "fuentes": [
-    {
-     "nombre": "carreraspopulares",
-     "url": "https://carreraspopulares.com/carrera/media-maraton-avila-monumental"
-    },
-    {
-     "nombre": "finishers",
-     "url": "https://www.finishers.com/event/avila-half-marathon"
-    },
-    {
-     "nombre": "runnea",
-     "url": "https://www.runnea.com/carreras-populares/media-maraton-avila/"
-    }
-   ],
-   "nivel_validacion": "confirmada_organizacion",
-   "ultima_comprobacion": "2026-10-16",
-   "web_estado": "activa_sin_fecha"
-  },
-  {
-   "id": "77735e0f08f0",
-   "nombre": "HYROX Barcelona",
-   "modalidad": "hyrox",
-   "fecha": "2026-11-11",
-   "fecha_confirmada": true,
-   "ciudad": "Barcelona",
-   "provincia": "Barcelona",
-   "ccaa": "Cataluña",
-   "lat": 41.3754487,
-   "lng": 2.1492186,
-   "precio": null,
-   "precio_texto": null,
-   "web_oficial": "https://hyrox.com/event/hyrox-barcelona-2/",
-   "ubicacion_aproximada": false,
-   "fuentes": [
-    {
-     "nombre": "hyrox_oficial",
-     "url": "https://hyrox.com/event/hyrox-barcelona-2/"
-    }
-   ],
-   "nivel_validacion": "confirmada_web_oficial",
-   "ultima_comprobacion": "2026-10-16",
-   "web_estado": "activa_sin_fecha",
-   "ultimo_intento_tecnico": "2026-10-20"
-  },
-  {
-   "id": "dc8f5492c67e",
-   "nombre": "Hyatlón Gran Canaria",
-   "modalidad": "hibrida",
-   "fecha": "2026-11-14",
-   "fecha_confirmada": true,
-   "ciudad": "Gran Canaria",
-   "provincia": null,
-   "ccaa": "Canarias",
-   "lat": 27.9580004,
-   "lng": -15.6062305,
-   "precio": null,
-   "precio_texto": null,
-   "web_oficial": "https://hyatlon.org/event/gran-canaria",
-   "ubicacion_aproximada": false,
-   "fuentes": [
-    {
-     "nombre": "hyatlon_oficial",
-     "url": "https://hyatlon.org/event/gran-canaria"
-    }
-   ],
-   "nivel_validacion": "confirmada_web_oficial",
-   "ultima_comprobacion": "2026-10-16",
-   "web_estado": "activa_sin_fecha"
-  },
-  {
-   "id": "df5be7e886aa",
-   "nombre": "Maraton de la Alcarria",
-   "modalidad": "maraton",
-   "fecha": "2026-11-14",
-   "fecha_confirmada": false,
-   "ciudad": "Alovera",
-   "provincia": "Guadalajara",
-   "ccaa": "Castilla-La Mancha",
-   "lat": 40.5953571,
-   "lng": -3.2487763,
-   "precio": null,
-   "precio_texto": null,
-   "web_oficial": null,
-   "ubicacion_aproximada": false,
-   "fuentes": [
-    {
-     "nombre": "carreraspopulares",
-     "url": "https://carreraspopulares.com/carrera/maraton-de-la-alcarria"
-    }
-   ],
-   "nivel_validacion": "por_verificar",
-   "ultima_comprobacion": "2026-10-20"
-  },
-  {
-   "id": "63c5a2da2dd8",
-   "nombre": "10K y 5K Almoradiel",
-   "modalidad": "5k",
-   "fecha": "2026-11-15",
-   "fecha_confirmada": false,
-   "ciudad": "Puebla de Almoradiel, La",
-   "provincia": "Toledo",
-   "ccaa": "Castilla-La Mancha",
-   "lat": 39.5982659,
-   "lng": -3.1186131,
-   "precio": null,
-   "precio_texto": null,
-   "web_oficial": null,
-   "ubicacion_aproximada": false,
-   "fuentes": [
-    {
-     "nombre": "carreraspopulares",
-     "url": "https://carreraspopulares.com/carrera/10k-almoradiel"
-    }
-   ],
-   "nivel_validacion": "por_verificar",
-   "ultima_comprobacion": "2026-10-20"
-  },
-  {
-   "id": "19fb9f02a6cd",
-   "nombre": "10K y 5K Almoradiel",
-   "modalidad": "10k",
-   "fecha": "2026-11-15",
-   "fecha_confirmada": false,
-   "ciudad": "Puebla de Almoradiel, La",
-   "provincia": "Toledo",
-   "ccaa": "Castilla-La Mancha",
-   "lat": 39.5982659,
-   "lng": -3.1186131,
-   "precio": null,
-   "precio_texto": null,
-   "web_oficial": null,
-   "ubicacion_aproximada": false,
-   "fuentes": [
-    {
-     "nombre": "carreraspopulares",
-     "url": "https://carreraspopulares.com/carrera/10k-almoradiel"
-    }
-   ],
-   "nivel_validacion": "por_verificar",
-   "ultima_comprobacion": "2026-10-20"
-  },
-  {
-   "id": "53c30e261a7c",
-   "nombre": "13ª CARRERA Y CAMINATA POPULAR POR LA DIABETES MADRID - 5K",
-   "modalidad": "5k",
-   "fecha": "2026-11-15",
-   "fecha_confirmada": false,
-   "ciudad": "Madrid",
-   "provincia": "Madrid",
-   "ccaa": "Comunidad de Madrid",
-   "lat": 40.4237276,
-   "lng": -3.6899043,
-   "precio": null,
-   "precio_texto": null,
-   "web_oficial": null,
-   "ubicacion_aproximada": false,
-   "fuentes": [
-    {
-     "nombre": "carreraspopulares",
-     "url": "https://carreraspopulares.com/carrera/carrera-y-caminata-popular-por-la-diabetes-madrid"
-    }
-   ],
-   "nivel_validacion": "por_verificar",
-   "ultima_comprobacion": "2026-10-20"
-  },
-  {
-   "id": "fbd68bbfde50",
-   "nombre": "Herri Krosa Bilbao 2026 - 10K",
-   "modalidad": "10k",
-   "fecha": "2026-11-15",
-   "fecha_confirmada": true,
-   "ciudad": null,
-   "provincia": "Bizkaia",
-   "ccaa": "País Vasco",
-   "lat": 43.238482,
-   "lng": -2.8516316,
-   "precio": 9,
-   "precio_texto": "desde 9 €",
-   "web_oficial": "https://www.herrikrosa.es/",
-   "ubicacion_aproximada": true,
-   "fuentes": [
-    {
-     "nombre": "runnea",
-     "url": "https://www.runnea.com/carreras-populares/herri-krosa-bilbao/"
-    }
-   ],
-   "nivel_validacion": "confirmada_web_oficial",
-   "ultima_comprobacion": "2026-11-01",
-   "web_estado": "activa"
-  },
-  {
-   "id": "93c0fcd08a5d",
-   "nombre": "I Maratón Imperial de Toledo",
-   "modalidad": "maraton",
-   "fecha": "2026-11-15",
-   "fecha_confirmada": true,
-   "ciudad": "Toledo",
-   "provincia": "Toledo",
-   "ccaa": "Castilla-La Mancha",
-   "lat": 39.8558913,
-   "lng": -4.024265,
-   "precio": 19,
-   "precio_texto": "desde 19 €",
-   "web_oficial": "https://maratondetoledo.es/",
-   "ubicacion_aproximada": false,
-   "fuentes": [
-    {
-     "nombre": "carreraspopulares",
-     "url": "https://carreraspopulares.com/carrera/maraton-imperial-de-toledo"
-    },
-    {
-     "nombre": "runnea",
-     "url": "https://www.runnea.com/carreras-populares/maraton-de-toledo/"
-    }
-   ],
-   "nivel_validacion": "confirmada_organizacion",
-   "ultima_comprobacion": "2026-10-16",
-   "web_estado": "activa_sin_fecha"
-  },
-  {
-   "id": "8a9426caa722",
-   "nombre": "Media Maratón Jaén 2026",
-   "modalidad": "medio_maraton",
-   "fecha": "2026-11-15",
-   "fecha_confirmada": true,
-   "ciudad": null,
-   "provincia": "Jaén",
-   "ccaa": "Andalucía",
-   "lat": 37.7728858,
-   "lng": -3.7883289,
-   "precio": 12,
-   "precio_texto": "desde 12 €",
-   "web_oficial": "https://jaenciudaddelatletismo.es",
-   "ubicacion_aproximada": true,
-   "fuentes": [
-    {
-     "nombre": "runnea",
-     "url": "https://www.runnea.com/carreras-populares/media-maraton-jaen/"
-    }
-   ],
-   "nivel_validacion": "confirmada_web_oficial",
-   "ultima_comprobacion": "2026-11-01",
-   "web_estado": "activa"
-  },
-  {
-   "id": "819e119dc47a",
-   "nombre": "Medio Maratón Orihuela Monumental",
-   "modalidad": "medio_maraton",
-   "fecha": "2026-11-15",
-   "fecha_confirmada": true,
-   "ciudad": "Orihuela",
-   "provincia": "Alicante",
-   "ccaa": "Comunitat Valenciana",
-   "lat": 38.0839833,
-   "lng": -0.9450405,
-   "precio": null,
-   "precio_texto": null,
-   "web_oficial": "https://www.tragamillas.org/main.htm",
-   "ubicacion_aproximada": true,
-   "fuentes": [
-    {
-     "nombre": "organizador_oficial",
-     "url": "https://www.tragamillas.org/main.htm"
-    },
-    {
-     "nombre": "inscripciones",
-     "url": "https://www.chiplevante.com/es/prueba/media-maraton-y-8k-de-orihuela-684-2026"
-    },
-    {
-     "nombre": "carreraspopulares",
-     "url": "https://carreraspopulares.com/carrera/medio-maraton-ciudad-de-orihuela"
-    }
-   ],
-   "nivel_validacion": "confirmada_web_oficial",
-   "ultima_comprobacion": "2026-10-20"
-  },
-  {
-   "id": "349bf5fffcd3",
-   "nombre": "Santa Cruz de Tenerife Half Marathon",
-   "modalidad": "medio_maraton",
-   "fecha": "2026-11-15",
-   "fecha_confirmada": true,
-   "ciudad": "Santa Cruz de Tenerife",
-   "provincia": "Santa Cruz de Tenerife",
-   "ccaa": "Canarias",
-   "lat": 28.4636296,
-   "lng": -16.2518467,
-   "precio": 19,
-   "precio_texto": "desde 19 €",
-   "web_oficial": "https://media.maratondetenerife.com/",
-   "ubicacion_aproximada": false,
-   "fuentes": [
-    {
-     "nombre": "finishers",
-     "url": "https://www.finishers.com/event/santa-cruz-de-tenerife-half-marathon"
-    },
-    {
-     "nombre": "runnersworld",
-     "url": "https://www.runnersworld.com/es/training/a70075791/calendario-carreras-medio-maraton-espana-2026/"
-    },
-    {
-     "nombre": "runnea",
-     "url": "https://www.runnea.com/carreras-populares/media-maraton-tenerife/"
-    }
-   ],
-   "nivel_validacion": "confirmada_organizacion",
-   "ultima_comprobacion": "2026-10-16",
-   "web_estado": "activa_sin_fecha"
-  },
-  {
-   "id": "28dc3d397fe7",
-   "nombre": "Xx Media Maratón Malpartida de Plasencia-reserva de la Biosfera de Monfragüe",
-   "modalidad": "medio_maraton",
-   "fecha": "2026-11-15",
-   "fecha_confirmada": false,
-   "ciudad": "Malpartida de Plasencia",
-   "provincia": "Cáceres",
-   "ccaa": "Extremadura",
-   "lat": 39.9811621,
-   "lng": -6.0437752,
-   "precio": null,
-   "precio_texto": null,
-   "web_oficial": null,
-   "ubicacion_aproximada": false,
-   "fuentes": [
-    {
-     "nombre": "carreraspopulares",
-     "url": "https://carreraspopulares.com/carrera/xix-media-maraton-malpartida-de-plasencia-reserva-de-la-biosfera-de-monfraguee-gran-premio-iberdrola-ED57710"
-    }
-   ],
-   "nivel_validacion": "por_verificar",
-   "ultima_comprobacion": "2026-10-20"
-  },
   {
    "id": "3a7f9e8b3094",
    "nombre": "Benidorm Half - 10K",
@@ -1210,7 +23,7 @@
     }
    ],
    "nivel_validacion": "confirmada_web_oficial",
-   "ultima_comprobacion": "2026-11-01",
+   "ultima_comprobacion": "2026-11-16",
    "web_estado": "activa"
   },
   {
@@ -1239,7 +52,7 @@
     }
    ],
    "nivel_validacion": "confirmada_web_oficial",
-   "ultima_comprobacion": "2026-11-01",
+   "ultima_comprobacion": "2026-11-16",
    "web_estado": "activa"
   },
   {
@@ -1264,7 +77,7 @@
     }
    ],
    "nivel_validacion": "confirmada_web_oficial",
-   "ultima_comprobacion": "2026-11-01",
+   "ultima_comprobacion": "2026-11-16",
    "web_estado": "activa"
   },
   {
@@ -1290,7 +103,7 @@
    ],
    "nivel_validacion": "fecha_estimada",
    "ultima_comprobacion": "2026-10-16",
-   "ultimo_intento_tecnico": "2026-11-01",
+   "ultimo_intento_tecnico": "2026-11-16",
    "web_estado": "caida"
   },
   {
@@ -1316,7 +129,7 @@
    ],
    "nivel_validacion": "fecha_estimada",
    "ultima_comprobacion": "2026-10-16",
-   "ultimo_intento_tecnico": "2026-11-01",
+   "ultimo_intento_tecnico": "2026-11-16",
    "web_estado": "caida"
   },
   {
@@ -1342,7 +155,7 @@
    ],
    "nivel_validacion": "fecha_estimada",
    "ultima_comprobacion": "2026-10-16",
-   "ultimo_intento_tecnico": "2026-11-01",
+   "ultimo_intento_tecnico": "2026-11-16",
    "web_estado": "caida"
   },
   {
@@ -1404,7 +217,7 @@
     }
    ],
    "nivel_validacion": "confirmada_web_oficial",
-   "ultima_comprobacion": "2026-11-01",
+   "ultima_comprobacion": "2026-11-16",
    "web_estado": "activa"
   },
   {
@@ -1433,7 +246,7 @@
     }
    ],
    "nivel_validacion": "confirmada_web_oficial",
-   "ultima_comprobacion": "2026-11-01",
+   "ultima_comprobacion": "2026-11-16",
    "web_estado": "activa"
   },
   {
@@ -1458,7 +271,7 @@
     }
    ],
    "nivel_validacion": "confirmada_web_oficial",
-   "ultima_comprobacion": "2026-11-01",
+   "ultima_comprobacion": "2026-11-16",
    "web_estado": "activa"
   },
   {
@@ -1483,7 +296,7 @@
     }
    ],
    "nivel_validacion": "confirmada_web_oficial",
-   "ultima_comprobacion": "2026-11-01",
+   "ultima_comprobacion": "2026-11-16",
    "web_estado": "activa"
   },
   {
@@ -1512,7 +325,7 @@
     }
    ],
    "nivel_validacion": "confirmada_web_oficial",
-   "ultima_comprobacion": "2026-11-01",
+   "ultima_comprobacion": "2026-11-16",
    "web_estado": "activa"
   },
   {
@@ -1591,8 +404,8 @@
     }
    ],
    "nivel_validacion": "confirmada_web_oficial",
-   "ultima_comprobacion": "2026-10-16",
-   "web_estado": "activa_sin_fecha"
+   "ultima_comprobacion": "2026-11-16",
+   "web_estado": "activa"
   },
   {
    "id": "418ac35cfea9",
@@ -1649,7 +462,7 @@
     }
    ],
    "nivel_validacion": "confirmada_web_oficial",
-   "ultima_comprobacion": "2026-11-01",
+   "ultima_comprobacion": "2026-11-16",
    "web_estado": "activa"
   },
   {
@@ -1678,7 +491,7 @@
     }
    ],
    "nivel_validacion": "confirmada_web_oficial",
-   "ultima_comprobacion": "2026-11-01",
+   "ultima_comprobacion": "2026-11-16",
    "web_estado": "activa"
   },
   {
@@ -1703,7 +516,7 @@
     }
    ],
    "nivel_validacion": "confirmada_web_oficial",
-   "ultima_comprobacion": "2026-11-01",
+   "ultima_comprobacion": "2026-11-16",
    "web_estado": "activa"
   },
   {
@@ -1810,8 +623,8 @@
     }
    ],
    "nivel_validacion": "confirmada_web_oficial",
-   "ultima_comprobacion": "2026-10-20",
-   "web_estado": "activa_sin_fecha"
+   "ultima_comprobacion": "2026-11-16",
+   "web_estado": "activa"
   },
   {
    "id": "041d4dca19be",
@@ -1923,7 +736,7 @@
     }
    ],
    "nivel_validacion": "confirmada_web_oficial",
-   "ultima_comprobacion": "2026-11-01",
+   "ultima_comprobacion": "2026-11-16",
    "web_estado": "activa"
   },
   {
@@ -1954,6 +767,54 @@
    "nivel_validacion": "confirmada_organizacion",
    "ultima_comprobacion": "2026-10-16",
    "web_estado": "activa_sin_fecha"
+  },
+  {
+   "id": "53f1e3abecce",
+   "nombre": "Mitja Marató Figueres - 10K",
+   "modalidad": "10k",
+   "fecha": "2026-12-06",
+   "fecha_confirmada": false,
+   "ciudad": "Figueres",
+   "provincia": "Girona",
+   "ccaa": "Cataluña",
+   "lat": 42.2666314,
+   "lng": 2.9638434,
+   "precio": null,
+   "precio_texto": null,
+   "web_oficial": null,
+   "ubicacion_aproximada": false,
+   "fuentes": [
+    {
+     "nombre": "carreraspopulares",
+     "url": "https://carreraspopulares.com/carrera/mitja-marato-figueres"
+    }
+   ],
+   "nivel_validacion": "por_verificar",
+   "ultima_comprobacion": "2026-11-16"
+  },
+  {
+   "id": "588dd239b6c7",
+   "nombre": "Mitja Marató Figueres",
+   "modalidad": "medio_maraton",
+   "fecha": "2026-12-06",
+   "fecha_confirmada": false,
+   "ciudad": "Figueres",
+   "provincia": "Girona",
+   "ccaa": "Cataluña",
+   "lat": 42.2666314,
+   "lng": 2.9638434,
+   "precio": null,
+   "precio_texto": null,
+   "web_oficial": null,
+   "ubicacion_aproximada": false,
+   "fuentes": [
+    {
+     "nombre": "carreraspopulares",
+     "url": "https://carreraspopulares.com/carrera/mitja-marato-figueres"
+    }
+   ],
+   "nivel_validacion": "por_verificar",
+   "ultima_comprobacion": "2026-11-16"
   },
   {
    "id": "bf8e4f5a3863",
@@ -2028,32 +889,8 @@
    ],
    "nivel_validacion": "fecha_estimada",
    "ultima_comprobacion": "2026-10-16",
-   "ultimo_intento_tecnico": "2026-11-01",
+   "ultimo_intento_tecnico": "2026-11-16",
    "web_estado": "caida"
-  },
-  {
-   "id": "7a4cc9cf570e",
-   "nombre": "Xiv 5K y 10K Fuentes de Ebro",
-   "modalidad": "5k",
-   "fecha": "2026-12-12",
-   "fecha_confirmada": false,
-   "ciudad": "Fuentes de Ebro",
-   "provincia": "Zaragoza",
-   "ccaa": "Aragón",
-   "lat": 41.5113985,
-   "lng": -0.6286721,
-   "precio": null,
-   "precio_texto": null,
-   "web_oficial": null,
-   "ubicacion_aproximada": false,
-   "fuentes": [
-    {
-     "nombre": "carreraspopulares",
-     "url": "https://carreraspopulares.com/carrera/10k-y-5k-fuentes-de-ebro"
-    }
-   ],
-   "nivel_validacion": "por_verificar",
-   "ultima_comprobacion": "2026-10-20"
   },
   {
    "id": "13eb6b1a40bc",
@@ -2080,6 +917,54 @@
    "ultima_comprobacion": "2026-10-20"
   },
   {
+   "id": "7a4cc9cf570e",
+   "nombre": "Xiv 5K y 10K Fuentes de Ebro",
+   "modalidad": "5k",
+   "fecha": "2026-12-12",
+   "fecha_confirmada": false,
+   "ciudad": "Fuentes de Ebro",
+   "provincia": "Zaragoza",
+   "ccaa": "Aragón",
+   "lat": 41.5113985,
+   "lng": -0.6286721,
+   "precio": null,
+   "precio_texto": null,
+   "web_oficial": null,
+   "ubicacion_aproximada": false,
+   "fuentes": [
+    {
+     "nombre": "carreraspopulares",
+     "url": "https://carreraspopulares.com/carrera/10k-y-5k-fuentes-de-ebro"
+    }
+   ],
+   "nivel_validacion": "por_verificar",
+   "ultima_comprobacion": "2026-10-20"
+  },
+  {
+   "id": "1f2c8f62f7da",
+   "nombre": "'zancadas Solidarias' Adc Hoyo - Carrera de Navidad - 10K",
+   "modalidad": "10k",
+   "fecha": "2026-12-13",
+   "fecha_confirmada": false,
+   "ciudad": "Hoyo de Manzanares",
+   "provincia": "Madrid",
+   "ccaa": "Comunidad de Madrid",
+   "lat": 40.6227334,
+   "lng": -3.9072054,
+   "precio": null,
+   "precio_texto": null,
+   "web_oficial": null,
+   "ubicacion_aproximada": false,
+   "fuentes": [
+    {
+     "nombre": "carreraspopulares",
+     "url": "https://carreraspopulares.com/carrera/zancadas-solidarias-adc-hoyo"
+    }
+   ],
+   "nivel_validacion": "por_verificar",
+   "ultima_comprobacion": "2026-11-16"
+  },
+  {
    "id": "67bf5fa31cb1",
    "nombre": "10K Alcobendas",
    "modalidad": "10k",
@@ -2101,8 +986,32 @@
     }
    ],
    "nivel_validacion": "confirmada_web_oficial",
-   "ultima_comprobacion": "2026-11-01",
+   "ultima_comprobacion": "2026-11-16",
    "web_estado": "activa"
+  },
+  {
+   "id": "11aa3d2a6acc",
+   "nombre": "10K Daimiel",
+   "modalidad": "10k",
+   "fecha": "2026-12-13",
+   "fecha_confirmada": false,
+   "ciudad": "Daimiel",
+   "provincia": "Ciudad Real",
+   "ccaa": "Castilla-La Mancha",
+   "lat": 39.072196,
+   "lng": -3.6143611,
+   "precio": null,
+   "precio_texto": null,
+   "web_oficial": null,
+   "ubicacion_aproximada": false,
+   "fuentes": [
+    {
+     "nombre": "carreraspopulares",
+     "url": "https://carreraspopulares.com/carrera/10k-daimiel"
+    }
+   ],
+   "nivel_validacion": "por_verificar",
+   "ultima_comprobacion": "2026-11-16"
   },
   {
    "id": "0cbc4bc67582",
@@ -2126,7 +1035,7 @@
     }
    ],
    "nivel_validacion": "confirmada_web_oficial",
-   "ultima_comprobacion": "2026-11-01",
+   "ultima_comprobacion": "2026-11-16",
    "web_estado": "activa"
   },
   {
@@ -2151,7 +1060,7 @@
     }
    ],
    "nivel_validacion": "confirmada_web_oficial",
-   "ultima_comprobacion": "2026-11-01",
+   "ultima_comprobacion": "2026-11-16",
    "web_estado": "activa"
   },
   {
@@ -2176,8 +1085,56 @@
     }
    ],
    "nivel_validacion": "confirmada_web_oficial",
-   "ultima_comprobacion": "2026-11-01",
+   "ultima_comprobacion": "2026-11-16",
    "web_estado": "activa"
+  },
+  {
+   "id": "57a950178460",
+   "nombre": "Iii 5K 10K Borja",
+   "modalidad": "10k",
+   "fecha": "2026-12-13",
+   "fecha_confirmada": false,
+   "ciudad": "Borja",
+   "provincia": "Zaragoza",
+   "ccaa": "Aragón",
+   "lat": 41.8347796,
+   "lng": -1.5330224,
+   "precio": null,
+   "precio_texto": null,
+   "web_oficial": null,
+   "ubicacion_aproximada": false,
+   "fuentes": [
+    {
+     "nombre": "carreraspopulares",
+     "url": "https://carreraspopulares.com/carrera/5k-10k-borja"
+    }
+   ],
+   "nivel_validacion": "por_verificar",
+   "ultima_comprobacion": "2026-11-16"
+  },
+  {
+   "id": "cc1ed105f68f",
+   "nombre": "Iii 5K 10K Borja",
+   "modalidad": "5k",
+   "fecha": "2026-12-13",
+   "fecha_confirmada": false,
+   "ciudad": "Borja",
+   "provincia": "Zaragoza",
+   "ccaa": "Aragón",
+   "lat": 41.8347796,
+   "lng": -1.5330224,
+   "precio": null,
+   "precio_texto": null,
+   "web_oficial": null,
+   "ubicacion_aproximada": false,
+   "fuentes": [
+    {
+     "nombre": "carreraspopulares",
+     "url": "https://carreraspopulares.com/carrera/5k-10k-borja"
+    }
+   ],
+   "nivel_validacion": "por_verificar",
+   "ultima_comprobacion": "2026-11-16"
   },
   {
    "id": "2c6ffae077ee",
@@ -2205,7 +1162,7 @@
     }
    ],
    "nivel_validacion": "confirmada_web_oficial",
-   "ultima_comprobacion": "2026-11-01",
+   "ultima_comprobacion": "2026-11-16",
    "web_estado": "activa"
   },
   {
@@ -2312,16 +1269,16 @@
    "web_estado": "activa_sin_fecha"
   },
   {
-   "id": "c55af305d5aa",
-   "nombre": "Xi 5K 10K San Mateo de Gállego",
+   "id": "20c99be3cbcc",
+   "nombre": "San Silvestre Bruja Alcantarilla - 5K",
    "modalidad": "5k",
    "fecha": "2026-12-19",
    "fecha_confirmada": false,
-   "ciudad": "San Mateo de Gállego",
-   "provincia": "Zaragoza",
-   "ccaa": "Aragón",
-   "lat": 41.8316282,
-   "lng": -0.7656157,
+   "ciudad": "Alcantarilla",
+   "provincia": "Murcia",
+   "ccaa": "Región de Murcia",
+   "lat": 37.9680649,
+   "lng": -1.2149543,
    "precio": null,
    "precio_texto": null,
    "web_oficial": null,
@@ -2329,11 +1286,11 @@
    "fuentes": [
     {
      "nombre": "carreraspopulares",
-     "url": "https://carreraspopulares.com/carrera/5k-10k-san-mateo-de-gallego"
+     "url": "https://carreraspopulares.com/carrera/san-silvestre-bruja-alcantarilla"
     }
    ],
    "nivel_validacion": "por_verificar",
-   "ultima_comprobacion": "2026-10-20"
+   "ultima_comprobacion": "2026-11-16"
   },
   {
    "id": "58be9860af0d",
@@ -2360,6 +1317,78 @@
    "ultima_comprobacion": "2026-10-20"
   },
   {
+   "id": "c55af305d5aa",
+   "nombre": "Xi 5K 10K San Mateo de Gállego",
+   "modalidad": "5k",
+   "fecha": "2026-12-19",
+   "fecha_confirmada": false,
+   "ciudad": "San Mateo de Gállego",
+   "provincia": "Zaragoza",
+   "ccaa": "Aragón",
+   "lat": 41.8316282,
+   "lng": -0.7656157,
+   "precio": null,
+   "precio_texto": null,
+   "web_oficial": null,
+   "ubicacion_aproximada": false,
+   "fuentes": [
+    {
+     "nombre": "carreraspopulares",
+     "url": "https://carreraspopulares.com/carrera/5k-10k-san-mateo-de-gallego"
+    }
+   ],
+   "nivel_validacion": "por_verificar",
+   "ultima_comprobacion": "2026-10-20"
+  },
+  {
+   "id": "25592c46452c",
+   "nombre": "5km Navideños Villaviciosa de Odón",
+   "modalidad": "5k",
+   "fecha": "2026-12-20",
+   "fecha_confirmada": false,
+   "ciudad": "Villaviciosa de Odón",
+   "provincia": "Madrid",
+   "ccaa": "Comunidad de Madrid",
+   "lat": 40.3573787,
+   "lng": -3.9002334,
+   "precio": null,
+   "precio_texto": null,
+   "web_oficial": null,
+   "ubicacion_aproximada": false,
+   "fuentes": [
+    {
+     "nombre": "carreraspopulares",
+     "url": "https://carreraspopulares.com/carrera/5km-navidenos-villaviciosa-de-odon"
+    }
+   ],
+   "nivel_validacion": "por_verificar",
+   "ultima_comprobacion": "2026-11-16"
+  },
+  {
+   "id": "fa3184b4ab16",
+   "nombre": "San Silvestre Alboraya - 5K",
+   "modalidad": "5k",
+   "fecha": "2026-12-27",
+   "fecha_confirmada": false,
+   "ciudad": "Alboraya",
+   "provincia": "Valencia",
+   "ccaa": "Comunitat Valenciana",
+   "lat": 39.5010119,
+   "lng": -0.3499577,
+   "precio": null,
+   "precio_texto": null,
+   "web_oficial": null,
+   "ubicacion_aproximada": false,
+   "fuentes": [
+    {
+     "nombre": "carreraspopulares",
+     "url": "https://carreraspopulares.com/carrera/san-silvestre-alboraya"
+    }
+   ],
+   "nivel_validacion": "por_verificar",
+   "ultima_comprobacion": "2026-11-16"
+  },
+  {
    "id": "0f360adfcbbd",
    "nombre": "San Silvestre Salmantina 2026 - 10K",
    "modalidad": "10k",
@@ -2381,7 +1410,7 @@
     }
    ],
    "nivel_validacion": "confirmada_web_oficial",
-   "ultima_comprobacion": "2026-11-01",
+   "ultima_comprobacion": "2026-11-16",
    "web_estado": "activa"
   },
   {
@@ -2514,6 +1543,30 @@
    "web_estado": "activa_sin_fecha"
   },
   {
+   "id": "204f8f735306",
+   "nombre": "San Silvestre Gurriata - 5K",
+   "modalidad": "5k",
+   "fecha": "2026-12-31",
+   "fecha_confirmada": false,
+   "ciudad": "San Lorenzo de El Escorial",
+   "provincia": "Madrid",
+   "ccaa": "Comunidad de Madrid",
+   "lat": 40.5926673,
+   "lng": -4.1471642,
+   "precio": null,
+   "precio_texto": null,
+   "web_oficial": null,
+   "ubicacion_aproximada": false,
+   "fuentes": [
+    {
+     "nombre": "carreraspopulares",
+     "url": "https://carreraspopulares.com/carrera/san-silvestre-gurriata"
+    }
+   ],
+   "nivel_validacion": "por_verificar",
+   "ultima_comprobacion": "2026-11-16"
+  },
+  {
    "id": "d0013c864734",
    "nombre": "10k Valencia",
    "modalidad": "10k",
@@ -2543,7 +1596,7 @@
     }
    ],
    "nivel_validacion": "confirmada_web_oficial",
-   "ultima_comprobacion": "2026-11-01",
+   "ultima_comprobacion": "2026-11-16",
    "web_estado": "activa"
   },
   {
@@ -2568,7 +1621,7 @@
     }
    ],
    "nivel_validacion": "confirmada_web_oficial",
-   "ultima_comprobacion": "2026-11-01",
+   "ultima_comprobacion": "2026-11-16",
    "web_estado": "activa"
   },
   {
@@ -2593,7 +1646,7 @@
     }
    ],
    "nivel_validacion": "confirmada_web_oficial",
-   "ultima_comprobacion": "2026-11-01",
+   "ultima_comprobacion": "2026-11-16",
    "web_estado": "activa"
   },
   {
@@ -2618,7 +1671,7 @@
     }
    ],
    "nivel_validacion": "confirmada_web_oficial",
-   "ultima_comprobacion": "2026-11-01",
+   "ultima_comprobacion": "2026-11-16",
    "web_estado": "activa"
   },
   {
@@ -2647,7 +1700,7 @@
     }
    ],
    "nivel_validacion": "confirmada_web_oficial",
-   "ultima_comprobacion": "2026-11-01",
+   "ultima_comprobacion": "2026-11-16",
    "web_estado": "activa"
   },
   {
@@ -2672,7 +1725,7 @@
     }
    ],
    "nivel_validacion": "confirmada_web_oficial",
-   "ultima_comprobacion": "2026-11-01",
+   "ultima_comprobacion": "2026-11-16",
    "web_estado": "activa"
   },
   {
@@ -2697,7 +1750,7 @@
     }
    ],
    "nivel_validacion": "confirmada_web_oficial",
-   "ultima_comprobacion": "2026-11-01",
+   "ultima_comprobacion": "2026-11-16",
    "web_estado": "activa"
   },
   {
@@ -2747,7 +1800,7 @@
    ],
    "nivel_validacion": "fecha_estimada",
    "ultima_comprobacion": "2026-10-16",
-   "ultimo_intento_tecnico": "2026-11-01",
+   "ultimo_intento_tecnico": "2026-11-16",
    "web_estado": "caida"
   },
   {
@@ -2772,7 +1825,7 @@
     }
    ],
    "nivel_validacion": "confirmada_web_oficial",
-   "ultima_comprobacion": "2026-11-01",
+   "ultima_comprobacion": "2026-11-16",
    "web_estado": "activa"
   },
   {
@@ -2797,7 +1850,7 @@
     }
    ],
    "nivel_validacion": "confirmada_web_oficial",
-   "ultima_comprobacion": "2026-11-01",
+   "ultima_comprobacion": "2026-11-16",
    "web_estado": "activa"
   },
   {
@@ -2822,8 +1875,32 @@
     }
    ],
    "nivel_validacion": "confirmada_web_oficial",
-   "ultima_comprobacion": "2026-11-01",
+   "ultima_comprobacion": "2026-11-16",
    "web_estado": "activa"
+  },
+  {
+   "id": "ca89271e0e76",
+   "nombre": "Media Maratón Entreparques la Rinconada",
+   "modalidad": "medio_maraton",
+   "fecha": "2027-01-24",
+   "fecha_confirmada": false,
+   "ciudad": "San José de la Rinconada",
+   "provincia": "Sevilla",
+   "ccaa": "Andalucía",
+   "lat": 37.4865155,
+   "lng": -5.9416528,
+   "precio": null,
+   "precio_texto": null,
+   "web_oficial": null,
+   "ubicacion_aproximada": false,
+   "fuentes": [
+    {
+     "nombre": "carreraspopulares",
+     "url": "https://carreraspopulares.com/carrera/media-maraton-entreparques-la-rinconada"
+    }
+   ],
+   "nivel_validacion": "por_verificar",
+   "ultima_comprobacion": "2026-11-16"
   },
   {
    "id": "81ef1653c462",
@@ -2900,6 +1977,58 @@
    "ultima_comprobacion": "2026-09-16"
   },
   {
+   "id": "2ed5fd9138e7",
+   "nombre": "Viii Almagro Maraton",
+   "modalidad": "maraton",
+   "fecha": "2027-01-30",
+   "fecha_confirmada": true,
+   "ciudad": "Almagro",
+   "provincia": "Ciudad Real",
+   "ccaa": "Castilla-La Mancha",
+   "lat": 38.888238,
+   "lng": -3.7118218,
+   "precio": null,
+   "precio_texto": null,
+   "web_oficial": null,
+   "ubicacion_aproximada": false,
+   "fuentes": [
+    {
+     "nombre": "carreraspopulares",
+     "url": "https://carreraspopulares.com/carrera/maraton-de-almagro"
+    },
+    {
+     "nombre": "finishers",
+     "url": "https://www.finishers.com/event/almagro-marathon-2"
+    }
+   ],
+   "nivel_validacion": "confirmada_organizacion",
+   "ultima_comprobacion": "2026-11-16"
+  },
+  {
+   "id": "c8a1c33c02df",
+   "nombre": "Media Maraton \"la Cal y el Olivo\"",
+   "modalidad": "medio_maraton",
+   "fecha": "2027-01-31",
+   "fecha_confirmada": false,
+   "ciudad": "Arahal",
+   "provincia": "Sevilla",
+   "ccaa": "Andalucía",
+   "lat": 37.2623933,
+   "lng": -5.5449325,
+   "precio": null,
+   "precio_texto": null,
+   "web_oficial": null,
+   "ubicacion_aproximada": false,
+   "fuentes": [
+    {
+     "nombre": "carreraspopulares",
+     "url": "https://carreraspopulares.com/carrera"
+    }
+   ],
+   "nivel_validacion": "por_verificar",
+   "ultima_comprobacion": "2026-11-16"
+  },
+  {
    "id": "6f4bdccb1cdd",
    "nombre": "Media Maratón Castellón 2027",
    "modalidad": "medio_maraton",
@@ -2921,7 +2050,7 @@
     }
    ],
    "nivel_validacion": "confirmada_web_oficial",
-   "ultima_comprobacion": "2026-11-01",
+   "ultima_comprobacion": "2026-11-16",
    "web_estado": "activa"
   },
   {
@@ -2997,13 +2126,13 @@
    ],
    "nivel_validacion": "confirmada_web_oficial",
    "ultima_comprobacion": "2026-10-16",
-   "web_estado": "activa_sin_fecha",
-   "ultimo_intento_tecnico": "2026-10-20"
+   "web_estado": "caida",
+   "ultimo_intento_tecnico": "2026-11-16"
   },
   {
-   "id": "b6022d9ec410",
+   "id": "ae253445faa8",
    "nombre": "Xi 5K 10K Frío Extremo 2027 Monreal del Campo",
-   "modalidad": "5k",
+   "modalidad": "10k",
    "fecha": "2027-02-06",
    "fecha_confirmada": false,
    "ciudad": "Monreal del Campo",
@@ -3025,9 +2154,9 @@
    "ultima_comprobacion": "2026-10-20"
   },
   {
-   "id": "ae253445faa8",
+   "id": "b6022d9ec410",
    "nombre": "Xi 5K 10K Frío Extremo 2027 Monreal del Campo",
-   "modalidad": "10k",
+   "modalidad": "5k",
    "fecha": "2027-02-06",
    "fecha_confirmada": false,
    "ciudad": "Monreal del Campo",
@@ -3310,7 +2439,7 @@
     }
    ],
    "nivel_validacion": "confirmada_web_oficial",
-   "ultima_comprobacion": "2026-11-01",
+   "ultima_comprobacion": "2026-11-16",
    "web_estado": "activa"
   },
   {
@@ -3335,7 +2464,7 @@
     }
    ],
    "nivel_validacion": "confirmada_web_oficial",
-   "ultima_comprobacion": "2026-11-01",
+   "ultima_comprobacion": "2026-11-16",
    "web_estado": "activa"
   },
   {
@@ -3438,7 +2567,7 @@
     }
    ],
    "nivel_validacion": "confirmada_web_oficial",
-   "ultima_comprobacion": "2026-11-01",
+   "ultima_comprobacion": "2026-11-16",
    "web_estado": "activa"
   },
   {
@@ -3524,7 +2653,7 @@
     }
    ],
    "nivel_validacion": "confirmada_web_oficial",
-   "ultima_comprobacion": "2026-11-01",
+   "ultima_comprobacion": "2026-11-16",
    "web_estado": "activa"
   },
   {
@@ -3678,7 +2807,7 @@
     }
    ],
    "nivel_validacion": "confirmada_web_oficial",
-   "ultima_comprobacion": "2026-11-01",
+   "ultima_comprobacion": "2026-11-16",
    "web_estado": "activa"
   },
   {
@@ -3703,13 +2832,13 @@
     }
    ],
    "nivel_validacion": "confirmada_web_oficial",
-   "ultima_comprobacion": "2026-11-01",
+   "ultima_comprobacion": "2026-11-16",
    "web_estado": "activa"
   },
   {
-   "id": "14a0e205f4ea",
+   "id": "d81a923aa30d",
    "nombre": "Xi 5K 10K Ciudad de Cariñena",
-   "modalidad": "5k",
+   "modalidad": "10k",
    "fecha": "2027-02-21",
    "fecha_confirmada": false,
    "ciudad": "Cariñena",
@@ -3731,9 +2860,9 @@
    "ultima_comprobacion": "2026-10-20"
   },
   {
-   "id": "d81a923aa30d",
+   "id": "14a0e205f4ea",
    "nombre": "Xi 5K 10K Ciudad de Cariñena",
-   "modalidad": "10k",
+   "modalidad": "5k",
    "fecha": "2027-02-21",
    "fecha_confirmada": false,
    "ciudad": "Cariñena",
@@ -3801,7 +2930,7 @@
     }
    ],
    "nivel_validacion": "confirmada_web_oficial",
-   "ultima_comprobacion": "2026-11-01",
+   "ultima_comprobacion": "2026-11-16",
    "web_estado": "activa"
   },
   {
@@ -3926,7 +3055,7 @@
     }
    ],
    "nivel_validacion": "confirmada_web_oficial",
-   "ultima_comprobacion": "2026-11-01",
+   "ultima_comprobacion": "2026-11-16",
    "web_estado": "activa"
   },
   {
@@ -3951,13 +3080,13 @@
     }
    ],
    "nivel_validacion": "confirmada_web_oficial",
-   "ultima_comprobacion": "2026-11-01",
+   "ultima_comprobacion": "2026-11-16",
    "web_estado": "activa"
   },
   {
-   "id": "da9eeb17a9cd",
+   "id": "f1e31fa65832",
    "nombre": "Xvi 5K 10K Ciudad de Teruel",
-   "modalidad": "5k",
+   "modalidad": "10k",
    "fecha": "2027-02-28",
    "fecha_confirmada": false,
    "ciudad": "Teruel",
@@ -3979,9 +3108,9 @@
    "ultima_comprobacion": "2026-10-20"
   },
   {
-   "id": "f1e31fa65832",
+   "id": "da9eeb17a9cd",
    "nombre": "Xvi 5K 10K Ciudad de Teruel",
-   "modalidad": "10k",
+   "modalidad": "5k",
    "fecha": "2027-02-28",
    "fecha_confirmada": false,
    "ciudad": "Teruel",
@@ -4053,7 +3182,7 @@
     }
    ],
    "nivel_validacion": "confirmada_web_oficial",
-   "ultima_comprobacion": "2026-11-01",
+   "ultima_comprobacion": "2026-11-16",
    "web_estado": "activa"
   },
   {
@@ -4103,7 +3232,7 @@
     }
    ],
    "nivel_validacion": "confirmada_web_oficial",
-   "ultima_comprobacion": "2026-11-01",
+   "ultima_comprobacion": "2026-11-16",
    "web_estado": "activa"
   },
   {
@@ -4181,8 +3310,56 @@
     }
    ],
    "nivel_validacion": "confirmada_web_oficial",
-   "ultima_comprobacion": "2026-11-01",
+   "ultima_comprobacion": "2026-11-16",
    "web_estado": "activa"
+  },
+  {
+   "id": "6ed9a36cb798",
+   "nombre": "Viii Carrera y Caminata Por la Igualdad 5K 10K. Todos los Días Cuentan",
+   "modalidad": "10k",
+   "fecha": "2027-03-07",
+   "fecha_confirmada": false,
+   "ciudad": "Zaragoza",
+   "provincia": "Zaragoza",
+   "ccaa": "Aragón",
+   "lat": 41.6915847,
+   "lng": -0.9101268,
+   "precio": null,
+   "precio_texto": null,
+   "web_oficial": null,
+   "ubicacion_aproximada": false,
+   "fuentes": [
+    {
+     "nombre": "carreraspopulares",
+     "url": "https://carreraspopulares.com/carrera/carrera-solidaria-por-la-igualdad-todos-los-dias-cuentan"
+    }
+   ],
+   "nivel_validacion": "por_verificar",
+   "ultima_comprobacion": "2026-11-16"
+  },
+  {
+   "id": "1753db18cb7f",
+   "nombre": "Viii Carrera y Caminata Por la Igualdad 5K 10K. Todos los Días Cuentan",
+   "modalidad": "5k",
+   "fecha": "2027-03-07",
+   "fecha_confirmada": false,
+   "ciudad": "Zaragoza",
+   "provincia": "Zaragoza",
+   "ccaa": "Aragón",
+   "lat": 41.6915847,
+   "lng": -0.9101268,
+   "precio": null,
+   "precio_texto": null,
+   "web_oficial": null,
+   "ubicacion_aproximada": false,
+   "fuentes": [
+    {
+     "nombre": "carreraspopulares",
+     "url": "https://carreraspopulares.com/carrera/carrera-solidaria-por-la-igualdad-todos-los-dias-cuentan"
+    }
+   ],
+   "nivel_validacion": "por_verificar",
+   "ultima_comprobacion": "2026-11-16"
   },
   {
    "id": "48a5f745f4fa",
@@ -4230,7 +3407,7 @@
     }
    ],
    "nivel_validacion": "confirmada_web_oficial",
-   "ultima_comprobacion": "2026-11-01",
+   "ultima_comprobacion": "2026-11-16",
    "web_estado": "activa"
   },
   {
@@ -4259,8 +3436,8 @@
     }
    ],
    "nivel_validacion": "confirmada_web_oficial",
-   "ultima_comprobacion": "2026-10-20",
-   "web_estado": "activa_sin_fecha"
+   "ultima_comprobacion": "2026-11-16",
+   "web_estado": "activa"
   },
   {
    "id": "a38546bd4155",
@@ -4292,7 +3469,7 @@
     }
    ],
    "nivel_validacion": "confirmada_web_oficial",
-   "ultima_comprobacion": "2026-11-01",
+   "ultima_comprobacion": "2026-11-16",
    "web_estado": "activa"
   },
   {
@@ -4321,7 +3498,7 @@
     }
    ],
    "nivel_validacion": "confirmada_web_oficial",
-   "ultima_comprobacion": "2026-11-01",
+   "ultima_comprobacion": "2026-11-16",
    "web_estado": "activa"
   },
   {
@@ -4346,7 +3523,7 @@
     }
    ],
    "nivel_validacion": "confirmada_web_oficial",
-   "ultima_comprobacion": "2026-11-01",
+   "ultima_comprobacion": "2026-11-16",
    "web_estado": "activa"
   },
   {
@@ -4445,7 +3622,8 @@
    ],
    "nivel_validacion": "confirmada_web_oficial",
    "ultima_comprobacion": "2026-10-16",
-   "web_estado": "activa_sin_fecha"
+   "web_estado": "caida",
+   "ultimo_intento_tecnico": "2026-11-16"
   },
   {
    "id": "ce73c3dfd6d3",
@@ -4469,7 +3647,7 @@
     }
    ],
    "nivel_validacion": "confirmada_web_oficial",
-   "ultima_comprobacion": "2026-11-01",
+   "ultima_comprobacion": "2026-11-16",
    "web_estado": "activa"
   },
   {
@@ -4544,7 +3722,7 @@
     }
    ],
    "nivel_validacion": "confirmada_web_oficial",
-   "ultima_comprobacion": "2026-11-01",
+   "ultima_comprobacion": "2026-11-16",
    "web_estado": "activa"
   },
   {
@@ -4624,9 +3802,9 @@
    "ultima_comprobacion": "2026-10-20"
   },
   {
-   "id": "9a76b53f5858",
+   "id": "62a076ffa266",
    "nombre": "Xvi 5K 10K Fraga Memorial Joaquín Calucho",
-   "modalidad": "5k",
+   "modalidad": "10k",
    "fecha": "2027-03-21",
    "fecha_confirmada": false,
    "ciudad": "Fraga",
@@ -4648,9 +3826,9 @@
    "ultima_comprobacion": "2026-10-20"
   },
   {
-   "id": "62a076ffa266",
+   "id": "9a76b53f5858",
    "nombre": "Xvi 5K 10K Fraga Memorial Joaquín Calucho",
-   "modalidad": "10k",
+   "modalidad": "5k",
    "fecha": "2027-03-21",
    "fecha_confirmada": false,
    "ciudad": "Fraga",
@@ -4717,7 +3895,7 @@
     }
    ],
    "nivel_validacion": "confirmada_web_oficial",
-   "ultima_comprobacion": "2026-11-01",
+   "ultima_comprobacion": "2026-11-16",
    "web_estado": "activa"
   },
   {
@@ -4746,7 +3924,7 @@
     }
    ],
    "nivel_validacion": "confirmada_web_oficial",
-   "ultima_comprobacion": "2026-11-01",
+   "ultima_comprobacion": "2026-11-16",
    "web_estado": "activa"
   },
   {
@@ -4821,7 +3999,7 @@
     }
    ],
    "nivel_validacion": "confirmada_web_oficial",
-   "ultima_comprobacion": "2026-11-01",
+   "ultima_comprobacion": "2026-11-16",
    "web_estado": "activa"
   },
   {
@@ -4875,7 +4053,7 @@
     }
    ],
    "nivel_validacion": "confirmada_web_oficial",
-   "ultima_comprobacion": "2026-11-01",
+   "ultima_comprobacion": "2026-11-16",
    "web_estado": "activa"
   },
   {
@@ -4904,7 +4082,7 @@
     }
    ],
    "nivel_validacion": "confirmada_web_oficial",
-   "ultima_comprobacion": "2026-11-01",
+   "ultima_comprobacion": "2026-11-16",
    "web_estado": "activa"
   },
   {
@@ -5051,7 +4229,7 @@
     }
    ],
    "nivel_validacion": "confirmada_web_oficial",
-   "ultima_comprobacion": "2026-11-01",
+   "ultima_comprobacion": "2026-11-16",
    "web_estado": "activa"
   },
   {
@@ -5076,7 +4254,7 @@
     }
    ],
    "nivel_validacion": "confirmada_web_oficial",
-   "ultima_comprobacion": "2026-11-01",
+   "ultima_comprobacion": "2026-11-16",
    "web_estado": "activa"
   },
   {
@@ -5101,7 +4279,7 @@
     }
    ],
    "nivel_validacion": "confirmada_web_oficial",
-   "ultima_comprobacion": "2026-11-01",
+   "ultima_comprobacion": "2026-11-16",
    "web_estado": "activa"
   },
   {
@@ -5126,8 +4304,8 @@
     }
    ],
    "nivel_validacion": "confirmada_web_oficial",
-   "ultima_comprobacion": "2026-10-20",
-   "web_estado": "caida",
+   "ultima_comprobacion": "2026-11-16",
+   "web_estado": "activa",
    "ultimo_intento_tecnico": "2026-11-01"
   },
   {
@@ -5156,7 +4334,7 @@
     }
    ],
    "nivel_validacion": "confirmada_web_oficial",
-   "ultima_comprobacion": "2026-11-01",
+   "ultima_comprobacion": "2026-11-16",
    "web_estado": "activa"
   },
   {
@@ -5302,7 +4480,7 @@
    ],
    "nivel_validacion": "fecha_estimada",
    "ultima_comprobacion": "2026-10-16",
-   "ultimo_intento_tecnico": "2026-11-01",
+   "ultimo_intento_tecnico": "2026-11-16",
    "web_estado": "caida"
   },
   {
@@ -5353,7 +4531,7 @@
    "nivel_validacion": "confirmada_web_oficial",
    "ultima_comprobacion": "2026-10-16",
    "web_estado": "caida",
-   "ultimo_intento_tecnico": "2026-11-01"
+   "ultimo_intento_tecnico": "2026-11-16"
   },
   {
    "id": "94ea6c513e39",
@@ -5378,7 +4556,7 @@
    ],
    "nivel_validacion": "confirmada_web_oficial",
    "ultima_comprobacion": "2026-11-01",
-   "ultimo_intento_tecnico": "2026-11-01",
+   "ultimo_intento_tecnico": "2026-11-16",
    "web_estado": "caida"
   },
   {
@@ -5428,7 +4606,7 @@
     }
    ],
    "nivel_validacion": "confirmada_web_oficial",
-   "ultima_comprobacion": "2026-11-01",
+   "ultima_comprobacion": "2026-11-16",
    "web_estado": "activa"
   },
   {
@@ -5454,7 +4632,7 @@
    ],
    "nivel_validacion": "fecha_estimada",
    "ultima_comprobacion": "2026-10-16",
-   "ultimo_intento_tecnico": "2026-11-01",
+   "ultimo_intento_tecnico": "2026-11-16",
    "web_estado": "caida"
   },
   {
@@ -5480,7 +4658,7 @@
    ],
    "nivel_validacion": "fecha_estimada",
    "ultima_comprobacion": "2026-10-16",
-   "ultimo_intento_tecnico": "2026-11-01",
+   "ultimo_intento_tecnico": "2026-11-16",
    "web_estado": "caida"
   },
   {
@@ -5533,7 +4711,32 @@
     }
    ],
    "nivel_validacion": "confirmada_web_oficial",
-   "ultima_comprobacion": "2026-11-01",
+   "ultima_comprobacion": "2026-11-16",
+   "web_estado": "activa"
+  },
+  {
+   "id": "66081b8d3acc",
+   "nombre": "Hondarribia 10k",
+   "modalidad": "10k",
+   "fecha": "2027-04-18",
+   "fecha_confirmada": true,
+   "ciudad": "Fontarabie",
+   "provincia": "Gipuzkoa",
+   "ccaa": "País Vasco",
+   "lat": 43.36859,
+   "lng": -1.79622,
+   "precio": null,
+   "precio_texto": null,
+   "web_oficial": "https://hondarribia10k.com/",
+   "ubicacion_aproximada": false,
+   "fuentes": [
+    {
+     "nombre": "finishers",
+     "url": "https://www.finishers.com/event/hondarribia-10k"
+    }
+   ],
+   "nivel_validacion": "confirmada_web_oficial",
+   "ultima_comprobacion": "2026-11-16",
    "web_estado": "activa"
   },
   {
@@ -5703,7 +4906,7 @@
     }
    ],
    "nivel_validacion": "confirmada_web_oficial",
-   "ultima_comprobacion": "2026-11-01",
+   "ultima_comprobacion": "2026-11-16",
    "web_estado": "activa"
   },
   {
@@ -5902,7 +5105,7 @@
     }
    ],
    "nivel_validacion": "confirmada_web_oficial",
-   "ultima_comprobacion": "2026-11-01",
+   "ultima_comprobacion": "2026-11-16",
    "web_estado": "activa"
   },
   {
@@ -5927,7 +5130,7 @@
     }
    ],
    "nivel_validacion": "confirmada_web_oficial",
-   "ultima_comprobacion": "2026-11-01",
+   "ultima_comprobacion": "2026-11-16",
    "web_estado": "activa"
   },
   {
@@ -5952,33 +5155,8 @@
     }
    ],
    "nivel_validacion": "confirmada_web_oficial",
-   "ultima_comprobacion": "2026-11-01",
+   "ultima_comprobacion": "2026-11-16",
    "web_estado": "activa"
-  },
-  {
-   "id": "f3c62d6da923",
-   "nombre": "Hondarribia 10k",
-   "modalidad": "10k",
-   "fecha": "2027-04-25",
-   "fecha_confirmada": false,
-   "ciudad": "Fontarabie",
-   "provincia": "Gipuzkoa",
-   "ccaa": "País Vasco",
-   "lat": 43.36859,
-   "lng": -1.79622,
-   "precio": null,
-   "precio_texto": null,
-   "web_oficial": "https://hondarribia10k.com/",
-   "ubicacion_aproximada": false,
-   "fuentes": [
-    {
-     "nombre": "finishers",
-     "url": "https://www.finishers.com/event/hondarribia-10k"
-    }
-   ],
-   "nivel_validacion": "fecha_estimada",
-   "ultima_comprobacion": "2026-10-16",
-   "web_estado": "activa_sin_fecha"
   },
   {
    "id": "e9f0a1673ef4",
@@ -6262,7 +5440,7 @@
    ],
    "nivel_validacion": "fecha_estimada",
    "ultima_comprobacion": "2026-10-16",
-   "ultimo_intento_tecnico": "2026-11-01",
+   "ultimo_intento_tecnico": "2026-11-16",
    "web_estado": "caida"
   },
   {
@@ -6557,7 +5735,7 @@
     }
    ],
    "nivel_validacion": "confirmada_web_oficial",
-   "ultima_comprobacion": "2026-11-01",
+   "ultima_comprobacion": "2026-11-16",
    "web_estado": "activa"
   },
   {
@@ -6807,7 +5985,7 @@
     }
    ],
    "nivel_validacion": "confirmada_web_oficial",
-   "ultima_comprobacion": "2026-11-01",
+   "ultima_comprobacion": "2026-11-16",
    "web_estado": "activa"
   },
   {
@@ -6832,7 +6010,7 @@
     }
    ],
    "nivel_validacion": "confirmada_web_oficial",
-   "ultima_comprobacion": "2026-11-01",
+   "ultima_comprobacion": "2026-11-16",
    "web_estado": "activa"
   },
   {
@@ -7028,7 +6206,7 @@
    ],
    "nivel_validacion": "fecha_estimada",
    "ultima_comprobacion": "2026-10-16",
-   "ultimo_intento_tecnico": "2026-11-01",
+   "ultimo_intento_tecnico": "2026-11-16",
    "web_estado": "caida"
   },
   {
@@ -7057,7 +6235,7 @@
     }
    ],
    "nivel_validacion": "confirmada_web_oficial",
-   "ultima_comprobacion": "2026-11-01",
+   "ultima_comprobacion": "2026-11-16",
    "web_estado": "activa"
   },
   {
@@ -7083,7 +6261,7 @@
    ],
    "nivel_validacion": "confirmada_web_oficial",
    "ultima_comprobacion": "2026-11-01",
-   "web_estado": "activa"
+   "web_estado": "activa_sin_fecha"
   },
   {
    "id": "c73b4ec15bd8",
@@ -7107,7 +6285,7 @@
     }
    ],
    "nivel_validacion": "confirmada_web_oficial",
-   "ultima_comprobacion": "2026-11-01",
+   "ultima_comprobacion": "2026-11-16",
    "web_estado": "activa"
   },
   {
@@ -7132,7 +6310,7 @@
     }
    ],
    "nivel_validacion": "confirmada_web_oficial",
-   "ultima_comprobacion": "2026-11-01",
+   "ultima_comprobacion": "2026-11-16",
    "web_estado": "activa"
   },
   {
@@ -7342,7 +6520,7 @@
    ],
    "nivel_validacion": "fecha_estimada",
    "ultima_comprobacion": "2026-10-16",
-   "ultimo_intento_tecnico": "2026-11-01",
+   "ultimo_intento_tecnico": "2026-11-16",
    "web_estado": "caida"
   },
   {
@@ -8082,7 +7260,7 @@
     }
    ],
    "nivel_validacion": "confirmada_web_oficial",
-   "ultima_comprobacion": "2026-11-01",
+   "ultima_comprobacion": "2026-11-16",
    "web_estado": "activa"
   },
   {
@@ -8306,7 +7484,7 @@
     }
    ],
    "nivel_validacion": "confirmada_web_oficial",
-   "ultima_comprobacion": "2026-11-01",
+   "ultima_comprobacion": "2026-11-16",
    "web_estado": "activa"
   },
   {
@@ -8477,7 +7655,7 @@
     }
    ],
    "nivel_validacion": "confirmada_web_oficial",
-   "ultima_comprobacion": "2026-11-01",
+   "ultima_comprobacion": "2026-11-16",
    "web_estado": "activa"
   },
   {
@@ -9467,8 +8645,8 @@
     }
    ],
    "nivel_validacion": "confirmada_web_oficial",
-   "ultima_comprobacion": "2026-10-20",
-   "web_estado": "activa_sin_fecha"
+   "ultima_comprobacion": "2026-11-16",
+   "web_estado": "activa"
   },
   {
    "id": "c5c635bfa22e",
@@ -9639,7 +8817,7 @@
    ],
    "nivel_validacion": "fecha_estimada",
    "ultima_comprobacion": "2026-10-16",
-   "ultimo_intento_tecnico": "2026-11-01",
+   "ultimo_intento_tecnico": "2026-11-16",
    "web_estado": "caida"
   },
   {
@@ -10299,7 +9477,7 @@
     }
    ],
    "nivel_validacion": "confirmada_web_oficial",
-   "ultima_comprobacion": "2026-11-01",
+   "ultima_comprobacion": "2026-11-16",
    "web_estado": "activa"
   },
   {
@@ -10349,7 +9527,7 @@
    ],
    "nivel_validacion": "fecha_estimada",
    "ultima_comprobacion": "2026-10-16",
-   "ultimo_intento_tecnico": "2026-11-01",
+   "ultimo_intento_tecnico": "2026-11-16",
    "web_estado": "caida"
   },
   {
@@ -11007,7 +10185,32 @@
     }
    ],
    "nivel_validacion": "confirmada_web_oficial",
-   "ultima_comprobacion": "2026-11-01",
+   "ultima_comprobacion": "2026-11-16",
+   "web_estado": "activa"
+  },
+  {
+   "id": "8899f1bc6ec7",
+   "nombre": "Maratón de Estepona Jardin de la Costa del Sol",
+   "modalidad": "maraton",
+   "fecha": "2027-10-10",
+   "fecha_confirmada": true,
+   "ciudad": "Estepona",
+   "provincia": "Málaga",
+   "ccaa": "Andalucía",
+   "lat": 36.42764,
+   "lng": -5.14589,
+   "precio": null,
+   "precio_texto": null,
+   "web_oficial": "https://www.maratoncostadelsol.com",
+   "ubicacion_aproximada": false,
+   "fuentes": [
+    {
+     "nombre": "finishers",
+     "url": "https://www.finishers.com/event/estepona-coast-of-the-sun-garden-marathon"
+    }
+   ],
+   "nivel_validacion": "confirmada_web_oficial",
+   "ultima_comprobacion": "2026-11-16",
    "web_estado": "activa"
   },
   {
@@ -11082,7 +10285,7 @@
    ],
    "nivel_validacion": "fecha_estimada",
    "ultima_comprobacion": "2026-10-16",
-   "ultimo_intento_tecnico": "2026-11-01",
+   "ultimo_intento_tecnico": "2026-11-16",
    "web_estado": "caida"
   },
   {
@@ -11229,7 +10432,7 @@
     }
    ],
    "nivel_validacion": "confirmada_web_oficial",
-   "ultima_comprobacion": "2026-11-01",
+   "ultima_comprobacion": "2026-11-16",
    "web_estado": "activa"
   },
   {
@@ -11254,7 +10457,7 @@
     }
    ],
    "nivel_validacion": "confirmada_web_oficial",
-   "ultima_comprobacion": "2026-11-01",
+   "ultima_comprobacion": "2026-11-16",
    "web_estado": "activa"
   },
   {
@@ -11378,6 +10581,31 @@
    "ultima_comprobacion": "2026-10-20"
   },
   {
+   "id": "2d79acb652b4",
+   "nombre": "Palma de Mallorca Marathon",
+   "modalidad": "maraton",
+   "fecha": "2027-10-17",
+   "fecha_confirmada": true,
+   "ciudad": "Palma de Mallorca",
+   "provincia": "Illes Balears",
+   "ccaa": "Illes Balears",
+   "lat": 39.56939,
+   "lng": 2.65024,
+   "precio": null,
+   "precio_texto": null,
+   "web_oficial": "https://www.palmademallorcamarathon.com/",
+   "ubicacion_aproximada": false,
+   "fuentes": [
+    {
+     "nombre": "finishers",
+     "url": "https://www.finishers.com/event/palma-de-mallorca-marathon"
+    }
+   ],
+   "nivel_validacion": "confirmada_web_oficial",
+   "ultima_comprobacion": "2026-11-16",
+   "web_estado": "activa"
+  },
+  {
    "id": "89095bb9af2e",
    "nombre": "Palma de Mallorca Marathon - 10K",
    "modalidad": "10k",
@@ -11399,7 +10627,7 @@
     }
    ],
    "nivel_validacion": "confirmada_web_oficial",
-   "ultima_comprobacion": "2026-11-01",
+   "ultima_comprobacion": "2026-11-16",
    "web_estado": "activa"
   },
   {
@@ -11424,32 +10652,7 @@
     }
    ],
    "nivel_validacion": "confirmada_web_oficial",
-   "ultima_comprobacion": "2026-11-01",
-   "web_estado": "activa"
-  },
-  {
-   "id": "2d79acb652b4",
-   "nombre": "Palma de Mallorca Marathon",
-   "modalidad": "maraton",
-   "fecha": "2027-10-17",
-   "fecha_confirmada": true,
-   "ciudad": "Palma de Mallorca",
-   "provincia": "Illes Balears",
-   "ccaa": "Illes Balears",
-   "lat": 39.56939,
-   "lng": 2.65024,
-   "precio": null,
-   "precio_texto": null,
-   "web_oficial": "https://www.palmademallorcamarathon.com/",
-   "ubicacion_aproximada": false,
-   "fuentes": [
-    {
-     "nombre": "finishers",
-     "url": "https://www.finishers.com/event/palma-de-mallorca-marathon"
-    }
-   ],
-   "nivel_validacion": "confirmada_web_oficial",
-   "ultima_comprobacion": "2026-11-01",
+   "ultima_comprobacion": "2026-11-16",
    "web_estado": "activa"
   },
   {
@@ -11474,7 +10677,7 @@
     }
    ],
    "nivel_validacion": "confirmada_web_oficial",
-   "ultima_comprobacion": "2026-11-01",
+   "ultima_comprobacion": "2026-11-16",
    "web_estado": "activa"
   },
   {
@@ -11499,7 +10702,7 @@
     }
    ],
    "nivel_validacion": "confirmada_web_oficial",
-   "ultima_comprobacion": "2026-11-01",
+   "ultima_comprobacion": "2026-11-16",
    "web_estado": "activa"
   },
   {
@@ -11524,7 +10727,7 @@
     }
    ],
    "nivel_validacion": "confirmada_web_oficial",
-   "ultima_comprobacion": "2026-11-01",
+   "ultima_comprobacion": "2026-11-16",
    "web_estado": "activa"
   },
   {
@@ -11549,7 +10752,7 @@
     }
    ],
    "nivel_validacion": "confirmada_web_oficial",
-   "ultima_comprobacion": "2026-11-01",
+   "ultima_comprobacion": "2026-11-16",
    "web_estado": "activa"
   },
   {
@@ -11920,7 +11123,7 @@
    ],
    "nivel_validacion": "fecha_estimada",
    "ultima_comprobacion": "2026-11-01",
-   "ultimo_intento_tecnico": "2026-11-01",
+   "ultimo_intento_tecnico": "2026-11-16",
    "web_estado": "caida"
   },
   {
@@ -12019,7 +11222,7 @@
    ],
    "nivel_validacion": "fecha_estimada",
    "ultima_comprobacion": "2026-11-01",
-   "ultimo_intento_tecnico": "2026-11-01",
+   "ultimo_intento_tecnico": "2026-11-16",
    "web_estado": "caida"
   },
   {
@@ -12045,7 +11248,7 @@
    ],
    "nivel_validacion": "fecha_estimada",
    "ultima_comprobacion": "2026-11-01",
-   "ultimo_intento_tecnico": "2026-11-01",
+   "ultimo_intento_tecnico": "2026-11-16",
    "web_estado": "caida"
   },
   {
@@ -12071,7 +11274,7 @@
    ],
    "nivel_validacion": "fecha_estimada",
    "ultima_comprobacion": "2026-11-01",
-   "ultimo_intento_tecnico": "2026-11-01",
+   "ultimo_intento_tecnico": "2026-11-16",
    "web_estado": "caida"
   },
   {
@@ -12097,6 +11300,434 @@
    ],
    "nivel_validacion": "fecha_estimada",
    "ultima_comprobacion": "2026-11-01",
+   "web_estado": "activa_sin_fecha"
+  },
+  {
+   "id": "229081a5dd84",
+   "nombre": "Media Maratón Ciudad de Huelva - 5K",
+   "modalidad": "5k",
+   "fecha": "2027-10-31",
+   "fecha_confirmada": false,
+   "ciudad": "Huelva",
+   "provincia": "Huelva",
+   "ccaa": "Andalucía",
+   "lat": 37.26638,
+   "lng": -6.94004,
+   "precio": null,
+   "precio_texto": null,
+   "web_oficial": "https://21kciudaddehuelva.es/",
+   "ubicacion_aproximada": false,
+   "fuentes": [
+    {
+     "nombre": "finishers",
+     "url": "https://www.finishers.com/event/media-maraton-ciudad-de-huelva"
+    }
+   ],
+   "nivel_validacion": "fecha_estimada",
+   "ultima_comprobacion": "2026-11-16",
+   "ultimo_intento_tecnico": "2026-11-16",
+   "web_estado": "caida"
+  },
+  {
+   "id": "52def658f82c",
+   "nombre": "Menorca Half Marathon - 10K",
+   "modalidad": "10k",
+   "fecha": "2027-10-31",
+   "fecha_confirmada": false,
+   "ciudad": "Minorca",
+   "provincia": "Illes Balears",
+   "ccaa": "Illes Balears",
+   "lat": 39.9991163,
+   "lng": 3.8389047,
+   "precio": null,
+   "precio_texto": null,
+   "web_oficial": "https://mitjamenorca.com/?page_id=186&lang=es",
+   "ubicacion_aproximada": false,
+   "fuentes": [
+    {
+     "nombre": "finishers",
+     "url": "https://www.finishers.com/event/menorca-half-marathon"
+    }
+   ],
+   "nivel_validacion": "fecha_estimada",
+   "ultima_comprobacion": "2026-11-16",
+   "web_estado": "activa_sin_fecha"
+  },
+  {
+   "id": "276c6db9a089",
+   "nombre": "Menorca Half Marathon",
+   "modalidad": "medio_maraton",
+   "fecha": "2027-10-31",
+   "fecha_confirmada": false,
+   "ciudad": "Minorca",
+   "provincia": "Illes Balears",
+   "ccaa": "Illes Balears",
+   "lat": 39.9991163,
+   "lng": 3.8389047,
+   "precio": null,
+   "precio_texto": null,
+   "web_oficial": "https://mitjamenorca.com/?page_id=186&lang=es",
+   "ubicacion_aproximada": false,
+   "fuentes": [
+    {
+     "nombre": "finishers",
+     "url": "https://www.finishers.com/event/menorca-half-marathon"
+    }
+   ],
+   "nivel_validacion": "fecha_estimada",
+   "ultima_comprobacion": "2026-11-16",
+   "web_estado": "activa_sin_fecha"
+  },
+  {
+   "id": "5735c53ac09d",
+   "nombre": "Sem-Marathon de Jaén - 10K",
+   "modalidad": "10k",
+   "fecha": "2027-10-31",
+   "fecha_confirmada": false,
+   "ciudad": "Jaén",
+   "provincia": "Jaén",
+   "ccaa": "Andalucía",
+   "lat": 37.7795941,
+   "lng": -3.784905699999999,
+   "precio": null,
+   "precio_texto": null,
+   "web_oficial": "https://jaenciudaddelatletismo.es/",
+   "ubicacion_aproximada": false,
+   "fuentes": [
+    {
+     "nombre": "finishers",
+     "url": "https://www.finishers.com/event/sem-marathon-de-jaen"
+    }
+   ],
+   "nivel_validacion": "fecha_estimada",
+   "ultima_comprobacion": "2026-11-16",
+   "web_estado": "activa_sin_fecha"
+  },
+  {
+   "id": "989485c8c7a3",
+   "nombre": "Sem-Marathon de Jaén - Media maratón",
+   "modalidad": "medio_maraton",
+   "fecha": "2027-10-31",
+   "fecha_confirmada": false,
+   "ciudad": "Jaén",
+   "provincia": "Jaén",
+   "ccaa": "Andalucía",
+   "lat": 37.7795941,
+   "lng": -3.784905699999999,
+   "precio": null,
+   "precio_texto": null,
+   "web_oficial": "https://jaenciudaddelatletismo.es/",
+   "ubicacion_aproximada": false,
+   "fuentes": [
+    {
+     "nombre": "finishers",
+     "url": "https://www.finishers.com/event/sem-marathon-de-jaen"
+    }
+   ],
+   "nivel_validacion": "fecha_estimada",
+   "ultima_comprobacion": "2026-11-16",
+   "web_estado": "activa_sin_fecha"
+  },
+  {
+   "id": "722b74c29ea3",
+   "nombre": "Mitja Sant Cugat - 5K",
+   "modalidad": "5k",
+   "fecha": "2027-11-02",
+   "fecha_confirmada": false,
+   "ciudad": "Sant Cugat del Vallès",
+   "provincia": "Barcelona",
+   "ccaa": "Cataluña",
+   "lat": 41.4720702,
+   "lng": 2.0865154,
+   "precio": null,
+   "precio_texto": null,
+   "web_oficial": "https://mitjamaratosantcugat.com/",
+   "ubicacion_aproximada": false,
+   "fuentes": [
+    {
+     "nombre": "finishers",
+     "url": "https://www.finishers.com/event/mitja-sant-cugat"
+    }
+   ],
+   "nivel_validacion": "fecha_estimada",
+   "ultima_comprobacion": "2026-11-16",
+   "web_estado": "activa_sin_fecha"
+  },
+  {
+   "id": "0ab93420774f",
+   "nombre": "Mitja Sant Cugat - 10K",
+   "modalidad": "10k",
+   "fecha": "2027-11-02",
+   "fecha_confirmada": false,
+   "ciudad": "Sant Cugat del Vallès",
+   "provincia": "Barcelona",
+   "ccaa": "Cataluña",
+   "lat": 41.4720702,
+   "lng": 2.0865154,
+   "precio": null,
+   "precio_texto": null,
+   "web_oficial": "https://mitjamaratosantcugat.com/",
+   "ubicacion_aproximada": false,
+   "fuentes": [
+    {
+     "nombre": "finishers",
+     "url": "https://www.finishers.com/event/mitja-sant-cugat"
+    }
+   ],
+   "nivel_validacion": "fecha_estimada",
+   "ultima_comprobacion": "2026-11-16",
+   "web_estado": "activa_sin_fecha"
+  },
+  {
+   "id": "63ea8bd917b8",
+   "nombre": "Fuengirola Half Marathon - 5K",
+   "modalidad": "5k",
+   "fecha": "2027-11-07",
+   "fecha_confirmada": false,
+   "ciudad": "Fuengirola",
+   "provincia": "Málaga",
+   "ccaa": "Andalucía",
+   "lat": 36.53998,
+   "lng": -4.62473,
+   "precio": null,
+   "precio_texto": null,
+   "web_oficial": "https://www.fuengirola.es/evento/vii-media-maraton-ciudad-de-fuengirola-2024/",
+   "ubicacion_aproximada": false,
+   "fuentes": [
+    {
+     "nombre": "finishers",
+     "url": "https://www.finishers.com/event/fuengirola-half-marathon"
+    }
+   ],
+   "nivel_validacion": "fecha_estimada",
+   "ultima_comprobacion": "2026-11-16",
+   "ultimo_intento_tecnico": "2026-11-16",
+   "web_estado": "caida"
+  },
+  {
+   "id": "0f8a44cda689",
+   "nombre": "Fuengirola Half Marathon",
+   "modalidad": "medio_maraton",
+   "fecha": "2027-11-07",
+   "fecha_confirmada": false,
+   "ciudad": "Fuengirola",
+   "provincia": "Málaga",
+   "ccaa": "Andalucía",
+   "lat": 36.53998,
+   "lng": -4.62473,
+   "precio": null,
+   "precio_texto": null,
+   "web_oficial": "https://www.fuengirola.es/evento/vii-media-maraton-ciudad-de-fuengirola-2024/",
+   "ubicacion_aproximada": false,
+   "fuentes": [
+    {
+     "nombre": "finishers",
+     "url": "https://www.finishers.com/event/fuengirola-half-marathon"
+    }
+   ],
+   "nivel_validacion": "fecha_estimada",
+   "ultima_comprobacion": "2026-11-16",
+   "ultimo_intento_tecnico": "2026-11-16",
+   "web_estado": "caida"
+  },
+  {
+   "id": "6084ed730d5e",
+   "nombre": "Malaga Marathon - Media maratón",
+   "modalidad": "medio_maraton",
+   "fecha": "2027-11-07",
+   "fecha_confirmada": false,
+   "ciudad": "Málaga",
+   "provincia": "Málaga",
+   "ccaa": "Andalucía",
+   "lat": 36.721261,
+   "lng": -4.4212655,
+   "precio": null,
+   "precio_texto": null,
+   "web_oficial": "https://www.generalimaratonmalaga.com/marathon-malaga-en/",
+   "ubicacion_aproximada": false,
+   "fuentes": [
+    {
+     "nombre": "finishers",
+     "url": "https://www.finishers.com/event/malaga-marathon"
+    }
+   ],
+   "nivel_validacion": "fecha_estimada",
+   "ultima_comprobacion": "2026-11-16",
+   "web_estado": "activa_sin_fecha"
+  },
+  {
+   "id": "d4e354d28bd4",
+   "nombre": "Malaga Marathon",
+   "modalidad": "maraton",
+   "fecha": "2027-11-07",
+   "fecha_confirmada": false,
+   "ciudad": "Málaga",
+   "provincia": "Málaga",
+   "ccaa": "Andalucía",
+   "lat": 36.721261,
+   "lng": -4.4212655,
+   "precio": null,
+   "precio_texto": null,
+   "web_oficial": "https://www.generalimaratonmalaga.com/marathon-malaga-en/",
+   "ubicacion_aproximada": false,
+   "fuentes": [
+    {
+     "nombre": "finishers",
+     "url": "https://www.finishers.com/event/malaga-marathon"
+    }
+   ],
+   "nivel_validacion": "fecha_estimada",
+   "ultima_comprobacion": "2026-11-16",
+   "web_estado": "activa_sin_fecha"
+  },
+  {
+   "id": "24b565beb461",
+   "nombre": "Mitja marató & 10 K de Gandía",
+   "modalidad": "10k",
+   "fecha": "2027-11-07",
+   "fecha_confirmada": false,
+   "ciudad": "Gandie",
+   "provincia": null,
+   "ccaa": null,
+   "lat": 38.968032,
+   "lng": -0.1844671,
+   "precio": null,
+   "precio_texto": null,
+   "web_oficial": "https://mitjagandia.org/",
+   "ubicacion_aproximada": false,
+   "fuentes": [
+    {
+     "nombre": "finishers",
+     "url": "https://www.finishers.com/event/gandia-half-marathon"
+    }
+   ],
+   "nivel_validacion": "fecha_estimada",
+   "ultima_comprobacion": "2026-11-16",
+   "web_estado": "activa_sin_fecha"
+  },
+  {
+   "id": "25a86fc9787e",
+   "nombre": "Mitja marató & 10 K de Gandía",
+   "modalidad": "medio_maraton",
+   "fecha": "2027-11-07",
+   "fecha_confirmada": false,
+   "ciudad": "Gandie",
+   "provincia": null,
+   "ccaa": null,
+   "lat": 38.968032,
+   "lng": -0.1844671,
+   "precio": null,
+   "precio_texto": null,
+   "web_oficial": "https://mitjagandia.org/",
+   "ubicacion_aproximada": false,
+   "fuentes": [
+    {
+     "nombre": "finishers",
+     "url": "https://www.finishers.com/event/gandia-half-marathon"
+    }
+   ],
+   "nivel_validacion": "fecha_estimada",
+   "ultima_comprobacion": "2026-11-16",
+   "web_estado": "activa_sin_fecha"
+  },
+  {
+   "id": "f8a2ae2e62ff",
+   "nombre": "The Great Mediterranean Race 21K",
+   "modalidad": "medio_maraton",
+   "fecha": "2027-11-07",
+   "fecha_confirmada": false,
+   "ciudad": "Alicante",
+   "provincia": "Alicante",
+   "ccaa": "Comunitat Valenciana",
+   "lat": 38.3459963,
+   "lng": -0.4906855,
+   "precio": null,
+   "precio_texto": null,
+   "web_oficial": "https://www.lagrancarreradelmediterraneo21k.com/en/v-gran-carrera-del-mediterraneo-21k/",
+   "ubicacion_aproximada": false,
+   "fuentes": [
+    {
+     "nombre": "finishers",
+     "url": "https://www.finishers.com/event/the-grand-mediterranean-21k-run"
+    }
+   ],
+   "nivel_validacion": "fecha_estimada",
+   "ultima_comprobacion": "2026-11-16",
+   "web_estado": "activa_sin_fecha"
+  },
+  {
+   "id": "f7ac8c313d4b",
+   "nombre": "Ávila Half Marathon - 10K",
+   "modalidad": "10k",
+   "fecha": "2027-11-07",
+   "fecha_confirmada": false,
+   "ciudad": "Ávila",
+   "provincia": "Ávila",
+   "ccaa": "Castilla y León",
+   "lat": 40.65724,
+   "lng": -4.69951,
+   "precio": null,
+   "precio_texto": null,
+   "web_oficial": "http://www.mmavilamonumental.com/web/presentacion",
+   "ubicacion_aproximada": false,
+   "fuentes": [
+    {
+     "nombre": "finishers",
+     "url": "https://www.finishers.com/event/avila-half-marathon"
+    }
+   ],
+   "nivel_validacion": "fecha_estimada",
+   "ultima_comprobacion": "2026-11-16",
+   "web_estado": "activa_sin_fecha"
+  },
+  {
+   "id": "1ca7adb7c3fe",
+   "nombre": "Ávila Half Marathon",
+   "modalidad": "medio_maraton",
+   "fecha": "2027-11-07",
+   "fecha_confirmada": false,
+   "ciudad": "Ávila",
+   "provincia": "Ávila",
+   "ccaa": "Castilla y León",
+   "lat": 40.65724,
+   "lng": -4.69951,
+   "precio": null,
+   "precio_texto": null,
+   "web_oficial": "http://www.mmavilamonumental.com/web/presentacion",
+   "ubicacion_aproximada": false,
+   "fuentes": [
+    {
+     "nombre": "finishers",
+     "url": "https://www.finishers.com/event/avila-half-marathon"
+    }
+   ],
+   "nivel_validacion": "fecha_estimada",
+   "ultima_comprobacion": "2026-11-16",
+   "web_estado": "activa_sin_fecha"
+  },
+  {
+   "id": "e56d2100dd38",
+   "nombre": "Santa Cruz de Tenerife Half Marathon",
+   "modalidad": "medio_maraton",
+   "fecha": "2027-11-14",
+   "fecha_confirmada": false,
+   "ciudad": "Santa Cruz de Tenerife",
+   "provincia": "Santa Cruz de Tenerife",
+   "ccaa": "Canarias",
+   "lat": 28.4636296,
+   "lng": -16.2518467,
+   "precio": null,
+   "precio_texto": null,
+   "web_oficial": "https://media.maratondetenerife.com/",
+   "ubicacion_aproximada": false,
+   "fuentes": [
+    {
+     "nombre": "finishers",
+     "url": "https://www.finishers.com/event/santa-cruz-de-tenerife-half-marathon"
+    }
+   ],
+   "nivel_validacion": "fecha_estimada",
+   "ultima_comprobacion": "2026-11-16",
    "web_estado": "activa_sin_fecha"
   }
  ]

@@ -1715,5 +1715,71 @@
   "provincia": "Huesca",
   "ccaa": "Aragón"
  },
+ "alboraya|valencia": {
+  "lat": 39.5010119,
+  "lng": -0.3499577,
+  "provincia": "Valencia",
+  "ccaa": "Comunitat Valenciana"
+ },
+ "figueres|girona": {
+  "lat": 42.2666314,
+  "lng": 2.9638434,
+  "provincia": "Girona",
+  "ccaa": "Cataluña"
+ },
+ "borja|zaragoza": {
+  "lat": 41.8347796,
+  "lng": -1.5330224,
+  "provincia": "Zaragoza",
+  "ccaa": "Aragón"
+ },
+ "daimiel|ciudad real": {
+  "lat": 39.072196,
+  "lng": -3.6143611,
+  "provincia": "Ciudad Real",
+  "ccaa": "Castilla-La Mancha"
+ },
+ "hoyo de manzanares|madrid": {
+  "lat": 40.6227334,
+  "lng": -3.9072054,
+  "provincia": null,
+  "ccaa": "Comunidad de Madrid"
+ },
+ "alcantarilla|murcia": {
+  "lat": 37.9680649,
+  "lng": -1.2149543,
+  "provincia": "Murcia",
+  "ccaa": "Región de Murcia"
+ },
+ "villaviciosa de odon|madrid": {
+  "lat": 40.3573787,
+  "lng": -3.9002334,
+  "provincia": null,
+  "ccaa": "Comunidad de Madrid"
+ },
+ "san lorenzo de el escorial|madrid": {
+  "lat": 40.5926673,
+  "lng": -4.1471642,
+  "provincia": null,
+  "ccaa": "Comunidad de Madrid"
+ },
+ "san jose de la rinconada|sevilla": {
+  "lat": 37.4865155,
+  "lng": -5.9416528,
+  "provincia": "Sevilla",
+  "ccaa": "Andalucía"
+ },
+ "almagro|ciudad real": {
+  "lat": 38.888238,
+  "lng": -3.7118218,
+  "provincia": "Ciudad Real",
+  "ccaa": "Castilla-La Mancha"
+ },
+ "arahal|sevilla": {
+  "lat": 37.2623933,
+  "lng": -5.5449325,
+  "provincia": "Sevilla",
+  "ccaa": "Andalucía"
+ },
  "gandie|": null
 }
