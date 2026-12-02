@@ -1781,5 +1781,35 @@
   "provincia": "Sevilla",
   "ccaa": "Andalucía"
  },
- "gandie|": null
+ "salinas|asturias": {
+  "lat": 43.5704021,
+  "lng": -5.956571,
+  "provincia": "Asturias",
+  "ccaa": "Asturias"
+ },
+ "castellon de la plana|castellon": {
+  "lat": 39.9860347,
+  "lng": -0.0377354,
+  "provincia": "Castellón",
+  "ccaa": "Comunitat Valenciana"
+ },
+ "torrox|malaga": {
+  "lat": 36.7705233,
+  "lng": -3.9530852,
+  "provincia": "Málaga",
+  "ccaa": "Andalucía"
+ },
+ "moncada|valencia": {
+  "lat": 39.5450484,
+  "lng": -0.3941015,
+  "provincia": "Valencia",
+  "ccaa": "Comunitat Valenciana"
+ },
+ "gandie|": null,
+ "sant josep de sa talaia|": {
+  "lat": 38.9220629,
+  "lng": 1.2939942,
+  "provincia": "Illes Balears",
+  "ccaa": "Illes Balears"
+ }
 }
