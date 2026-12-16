@@ -1805,11 +1805,35 @@
   "provincia": "Valencia",
   "ccaa": "Comunitat Valenciana"
  },
- "gandie|": null,
  "sant josep de sa talaia|": {
   "lat": 38.9220629,
   "lng": 1.2939942,
   "provincia": "Illes Balears",
   "ccaa": "Illes Balears"
- }
+ },
+ "cornella de llobregat|barcelona": {
+  "lat": 41.355724,
+  "lng": 2.0706225,
+  "provincia": "Barcelona",
+  "ccaa": "Cataluña"
+ },
+ "sant antoni de calonge|girona": {
+  "lat": 41.8472742,
+  "lng": 3.1026026,
+  "provincia": "Girona",
+  "ccaa": "Cataluña"
+ },
+ "cornella|barcelona": {
+  "lat": 41.355724,
+  "lng": 2.0706225,
+  "provincia": "Barcelona",
+  "ccaa": "Cataluña"
+ },
+ "cercedilla — sierra de guadarrama|madrid": {
+  "lat": 40.7398163,
+  "lng": -4.0511044,
+  "provincia": "Madrid",
+  "ccaa": "Comunidad de Madrid"
+ },
+ "gandie|": null
 }

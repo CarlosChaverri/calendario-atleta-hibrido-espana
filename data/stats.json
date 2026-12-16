@@ -1,27 +1,27 @@
 {
- "generado": "2026-12-02T00:04:47",
- "total": 463,
+ "generado": "2026-12-16T16:11:27",
+ "total": 453,
  "por_modalidad": {
-  "obstaculos": 11,
-  "maraton": 35,
-  "10k": 92,
-  "medio_maraton": 108,
   "5k": 57,
-  "hyrox": 4,
+  "10k": 86,
+  "medio_maraton": 105,
+  "maraton": 36,
+  "hyrox": 5,
   "hibrida": 6,
+  "obstaculos": 8,
   "triatlon_olimpico": 41,
   "triatlon_media": 35,
   "triatlon_sprint": 67,
   "triatlon_larga": 7
  },
  "por_nivel": {
-  "confirmada_web_oficial": 96,
-  "confirmada_organizacion": 41,
-  "por_verificar": 39,
-  "fecha_estimada": 287
+  "por_verificar": 33,
+  "confirmada_web_oficial": 94,
+  "fecha_estimada": 289,
+  "confirmada_organizacion": 37
  },
  "sin_coordenadas": 4,
- "con_precio": 30,
- "con_web_oficial": 270,
- "visibles": 129
+ "con_precio": 29,
+ "con_web_oficial": 266,
+ "visibles": 125
 }
