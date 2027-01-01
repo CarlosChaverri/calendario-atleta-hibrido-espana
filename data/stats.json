@@ -1,11 +1,11 @@
 {
- "generado": "2026-12-16T16:11:27",
- "total": 453,
+ "generado": "2027-01-01T13:52:01",
+ "total": 473,
  "por_modalidad": {
-  "5k": 57,
-  "10k": 86,
-  "medio_maraton": 105,
-  "maraton": 36,
+  "5k": 53,
+  "10k": 93,
+  "medio_maraton": 118,
+  "maraton": 40,
   "hyrox": 5,
   "hibrida": 6,
   "obstaculos": 8,
@@ -15,13 +15,13 @@
   "triatlon_larga": 7
  },
  "por_nivel": {
-  "por_verificar": 33,
-  "confirmada_web_oficial": 94,
-  "fecha_estimada": 289,
+  "por_verificar": 50,
+  "confirmada_web_oficial": 100,
+  "fecha_estimada": 286,
   "confirmada_organizacion": 37
  },
- "sin_coordenadas": 4,
- "con_precio": 29,
- "con_web_oficial": 266,
- "visibles": 125
+ "sin_coordenadas": 5,
+ "con_precio": 28,
+ "con_web_oficial": 269,
+ "visibles": 134
 }

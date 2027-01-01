@@ -1835,5 +1835,90 @@
   "provincia": "Madrid",
   "ccaa": "Comunidad de Madrid"
  },
+ "polinya|barcelona": {
+  "lat": 41.5576041,
+  "lng": 2.1566544,
+  "provincia": "Barcelona",
+  "ccaa": "Cataluña"
+ },
+ "leon|leon": {
+  "lat": 42.5934528,
+  "lng": -5.5616416,
+  "provincia": "León",
+  "ccaa": "Castilla y León"
+ },
+ "sumacarcer|valencia": {
+  "lat": 39.0962162,
+  "lng": -0.6296261,
+  "provincia": "Valencia",
+  "ccaa": "Comunitat Valenciana"
+ },
+ "garin|gipuzkoa": {
+  "lat": 43.0784729,
+  "lng": -2.2251442,
+  "provincia": "Gipuzkoa",
+  "ccaa": "País Vasco"
+ },
+ "la frontera - el hierro|santa cruz de tenerife": null,
+ "alzira|valencia": {
+  "lat": 39.151212,
+  "lng": -0.4346556,
+  "provincia": "Valencia",
+  "ccaa": "Comunitat Valenciana"
+ },
+ "sant cugat|barcelona": {
+  "lat": 41.4707933,
+  "lng": 2.0848815,
+  "provincia": "Barcelona",
+  "ccaa": "Cataluña"
+ },
+ "torrent|valencia": {
+  "lat": 39.436668,
+  "lng": -0.4656213,
+  "provincia": "Valencia",
+  "ccaa": "Comunitat Valenciana"
+ },
+ "parla|madrid": {
+  "lat": 40.2373952,
+  "lng": -3.7718902,
+  "provincia": "Madrid",
+  "ccaa": "Comunidad de Madrid"
+ },
+ "moixent|valencia": {
+  "lat": 38.8753162,
+  "lng": -0.7495353,
+  "provincia": "Valencia",
+  "ccaa": "Comunitat Valenciana"
+ },
+ "alginet|valencia": {
+  "lat": 39.2651129,
+  "lng": -0.4716912,
+  "provincia": "Valencia",
+  "ccaa": "Comunitat Valenciana"
+ },
+ "arroyo de la encomienda | valladolid|valladolid": {
+  "lat": 41.6255445,
+  "lng": -4.7732974,
+  "provincia": "Valladolid",
+  "ccaa": "Castilla y León"
+ },
+ "serra|valencia": {
+  "lat": 39.6851966,
+  "lng": -0.4281287,
+  "provincia": "Valencia",
+  "ccaa": "Comunitat Valenciana"
+ },
+ "calonge i sant antoni|girona": {
+  "lat": 41.8621762,
+  "lng": 3.0660825,
+  "provincia": "Girona",
+  "ccaa": "Cataluña"
+ },
+ "palamos|girona": {
+  "lat": 41.8495354,
+  "lng": 3.1278785,
+  "provincia": "Girona",
+  "ccaa": "Cataluña"
+ },
  "gandie|": null
 }

@@ -1,106 +1,6 @@
 {
- "generado": "2026-12-16T16:11:27",
+ "generado": "2027-01-01T13:52:01",
  "carreras": [
-  {
-   "id": "0f360adfcbbd",
-   "nombre": "San Silvestre Salmantina 2026 - 10K",
-   "modalidad": "10k",
-   "fecha": "2026-12-27",
-   "fecha_confirmada": true,
-   "ciudad": null,
-   "provincia": "Salamanca",
-   "ccaa": "Castilla y León",
-   "lat": 40.9651572,
-   "lng": -5.6640182,
-   "precio": 5,
-   "precio_texto": "desde 5 €",
-   "web_oficial": "http://www.sansilvestresalmantina.com/",
-   "ubicacion_aproximada": true,
-   "fuentes": [
-    {
-     "nombre": "runnea",
-     "url": "https://www.runnea.com/carreras-populares/san-silvestre-salmantina/"
-    }
-   ],
-   "nivel_validacion": "confirmada_web_oficial",
-   "ultima_comprobacion": "2026-12-16",
-   "web_estado": "activa"
-  },
-  {
-   "id": "1f4c5963a65c",
-   "nombre": "San Silvestre Onupolis - 10K",
-   "modalidad": "10k",
-   "fecha": "2026-12-30",
-   "fecha_confirmada": true,
-   "ciudad": "Huelva",
-   "provincia": "Huelva",
-   "ccaa": "Andalucía",
-   "lat": 37.26638,
-   "lng": -6.94004,
-   "precio": null,
-   "precio_texto": null,
-   "web_oficial": "https://www.onupolis.es/",
-   "ubicacion_aproximada": false,
-   "fuentes": [
-    {
-     "nombre": "finishers",
-     "url": "https://www.finishers.com/event/san-silvestre-onupolis"
-    }
-   ],
-   "nivel_validacion": "confirmada_organizacion",
-   "ultima_comprobacion": "2026-10-16",
-   "web_estado": "activa_sin_fecha"
-  },
-  {
-   "id": "0fbea450c13e",
-   "nombre": "San Silvestre Onupolis - 5K",
-   "modalidad": "5k",
-   "fecha": "2026-12-30",
-   "fecha_confirmada": true,
-   "ciudad": "Huelva",
-   "provincia": "Huelva",
-   "ccaa": "Andalucía",
-   "lat": 37.26638,
-   "lng": -6.94004,
-   "precio": null,
-   "precio_texto": null,
-   "web_oficial": "https://www.onupolis.es/",
-   "ubicacion_aproximada": false,
-   "fuentes": [
-    {
-     "nombre": "finishers",
-     "url": "https://www.finishers.com/event/san-silvestre-onupolis"
-    }
-   ],
-   "nivel_validacion": "confirmada_organizacion",
-   "ultima_comprobacion": "2026-10-16",
-   "web_estado": "activa_sin_fecha"
-  },
-  {
-   "id": "455adc2e397f",
-   "nombre": "San Silvestre Vallecana - 10K",
-   "modalidad": "10k",
-   "fecha": "2026-12-31",
-   "fecha_confirmada": true,
-   "ciudad": "Madrid",
-   "provincia": "Madrid",
-   "ccaa": "Comunidad de Madrid",
-   "lat": 40.4167754,
-   "lng": -3.7037902,
-   "precio": null,
-   "precio_texto": null,
-   "web_oficial": "https://www.sansilvestrevallecana.com/popular_en.php",
-   "ubicacion_aproximada": false,
-   "fuentes": [
-    {
-     "nombre": "finishers",
-     "url": "https://www.finishers.com/event/san-silvestre-vallecana"
-    }
-   ],
-   "nivel_validacion": "confirmada_organizacion",
-   "ultima_comprobacion": "2026-12-02",
-   "web_estado": "activa_sin_fecha"
-  },
   {
    "id": "d0013c864734",
    "nombre": "10k Valencia",
@@ -132,7 +32,8 @@
    ],
    "nivel_validacion": "confirmada_web_oficial",
    "ultima_comprobacion": "2026-12-16",
-   "web_estado": "activa"
+   "web_estado": "caida",
+   "ultimo_intento_tecnico": "2027-01-01"
   },
   {
    "id": "406dec2b5c07",
@@ -157,7 +58,8 @@
    ],
    "nivel_validacion": "confirmada_web_oficial",
    "ultima_comprobacion": "2026-12-16",
-   "web_estado": "activa"
+   "web_estado": "caida",
+   "ultimo_intento_tecnico": "2027-01-01"
   },
   {
    "id": "a304c619a3e6",
@@ -186,7 +88,8 @@
    ],
    "nivel_validacion": "confirmada_web_oficial",
    "ultima_comprobacion": "2026-12-16",
-   "web_estado": "activa"
+   "web_estado": "caida",
+   "ultimo_intento_tecnico": "2027-01-01"
   },
   {
    "id": "c53f0eb19f7d",
@@ -211,7 +114,8 @@
    ],
    "nivel_validacion": "confirmada_web_oficial",
    "ultima_comprobacion": "2026-12-16",
-   "web_estado": "activa"
+   "web_estado": "caida",
+   "ultimo_intento_tecnico": "2027-01-01"
   },
   {
    "id": "10fc04a8d6ab",
@@ -236,7 +140,8 @@
    ],
    "nivel_validacion": "confirmada_web_oficial",
    "ultima_comprobacion": "2026-12-16",
-   "web_estado": "activa"
+   "web_estado": "caida",
+   "ultimo_intento_tecnico": "2027-01-01"
   },
   {
    "id": "6cdef3b2d954",
@@ -265,7 +170,7 @@
    ],
    "nivel_validacion": "confirmada_web_oficial",
    "ultima_comprobacion": "2026-12-16",
-   "web_estado": "activa"
+   "web_estado": "activa_sin_fecha"
   },
   {
    "id": "29c6caad38a3",
@@ -290,7 +195,7 @@
    ],
    "nivel_validacion": "confirmada_web_oficial",
    "ultima_comprobacion": "2026-12-16",
-   "web_estado": "activa"
+   "web_estado": "activa_sin_fecha"
   },
   {
    "id": "8e0872b1280e",
@@ -315,7 +220,7 @@
    ],
    "nivel_validacion": "confirmada_web_oficial",
    "ultima_comprobacion": "2026-12-16",
-   "web_estado": "activa"
+   "web_estado": "activa_sin_fecha"
   },
   {
    "id": "7d188c827079",
@@ -339,7 +244,7 @@
     }
    ],
    "nivel_validacion": "confirmada_web_oficial",
-   "ultima_comprobacion": "2026-12-16",
+   "ultima_comprobacion": "2027-01-01",
    "web_estado": "activa"
   },
   {
@@ -364,7 +269,7 @@
     }
    ],
    "nivel_validacion": "confirmada_web_oficial",
-   "ultima_comprobacion": "2026-12-16",
+   "ultima_comprobacion": "2027-01-01",
    "web_estado": "activa"
   },
   {
@@ -389,7 +294,7 @@
     }
    ],
    "nivel_validacion": "confirmada_web_oficial",
-   "ultima_comprobacion": "2026-12-16",
+   "ultima_comprobacion": "2027-01-01",
    "web_estado": "activa"
   },
   {
@@ -419,7 +324,7 @@
    ],
    "nivel_validacion": "confirmada_web_oficial",
    "ultima_comprobacion": "2026-12-16",
-   "web_estado": "activa"
+   "web_estado": "activa_sin_fecha"
   },
   {
    "id": "707a490b12f0",
@@ -495,7 +400,7 @@
     }
    ],
    "nivel_validacion": "confirmada_web_oficial",
-   "ultima_comprobacion": "2026-12-16",
+   "ultima_comprobacion": "2027-01-01",
    "web_estado": "activa"
   },
   {
@@ -521,7 +426,8 @@
    ],
    "nivel_validacion": "confirmada_web_oficial",
    "ultima_comprobacion": "2026-12-16",
-   "web_estado": "activa_sin_fecha"
+   "web_estado": "caida",
+   "ultimo_intento_tecnico": "2027-01-01"
   },
   {
    "id": "302f64780fab",
@@ -546,8 +452,8 @@
    ],
    "nivel_validacion": "confirmada_web_oficial",
    "ultima_comprobacion": "2026-10-16",
-   "web_estado": "activa_sin_fecha",
-   "ultimo_intento_tecnico": "2026-11-16"
+   "web_estado": "caida",
+   "ultimo_intento_tecnico": "2027-01-01"
   },
   {
    "id": "d68ecc36e5e1",
@@ -663,7 +569,7 @@
    ],
    "nivel_validacion": "confirmada_organizacion",
    "ultima_comprobacion": "2026-10-16",
-   "web_estado": "caida",
+   "web_estado": "activa_sin_fecha",
    "ultimo_intento_tecnico": "2026-12-16"
   },
   {
@@ -689,7 +595,7 @@
    ],
    "nivel_validacion": "confirmada_organizacion",
    "ultima_comprobacion": "2026-10-16",
-   "web_estado": "caida",
+   "web_estado": "activa_sin_fecha",
    "ultimo_intento_tecnico": "2026-12-16"
   },
   {
@@ -715,7 +621,7 @@
    ],
    "nivel_validacion": "confirmada_organizacion",
    "ultima_comprobacion": "2026-10-16",
-   "web_estado": "caida",
+   "web_estado": "activa_sin_fecha",
    "ultimo_intento_tecnico": "2026-12-16"
   },
   {
@@ -740,7 +646,7 @@
     }
    ],
    "nivel_validacion": "confirmada_web_oficial",
-   "ultima_comprobacion": "2026-12-16",
+   "ultima_comprobacion": "2027-01-01",
    "web_estado": "activa"
   },
   {
@@ -765,7 +671,7 @@
     }
    ],
    "nivel_validacion": "confirmada_web_oficial",
-   "ultima_comprobacion": "2026-12-16",
+   "ultima_comprobacion": "2027-01-01",
    "web_estado": "activa"
   },
   {
@@ -794,7 +700,7 @@
     }
    ],
    "nivel_validacion": "confirmada_web_oficial",
-   "ultima_comprobacion": "2026-12-16",
+   "ultima_comprobacion": "2027-01-01",
    "web_estado": "activa"
   },
   {
@@ -856,7 +762,7 @@
     }
    ],
    "nivel_validacion": "confirmada_web_oficial",
-   "ultima_comprobacion": "2026-12-16",
+   "ultima_comprobacion": "2027-01-01",
    "web_estado": "activa"
   },
   {
@@ -935,7 +841,7 @@
     }
    ],
    "nivel_validacion": "confirmada_web_oficial",
-   "ultima_comprobacion": "2026-12-16",
+   "ultima_comprobacion": "2027-01-01",
    "web_estado": "activa"
   },
   {
@@ -960,7 +866,7 @@
     }
    ],
    "nivel_validacion": "confirmada_web_oficial",
-   "ultima_comprobacion": "2026-12-16",
+   "ultima_comprobacion": "2027-01-01",
    "web_estado": "activa"
   },
   {
@@ -985,7 +891,7 @@
     }
    ],
    "nivel_validacion": "confirmada_web_oficial",
-   "ultima_comprobacion": "2026-12-16",
+   "ultima_comprobacion": "2027-01-01",
    "web_estado": "activa"
   },
   {
@@ -1060,7 +966,7 @@
     }
    ],
    "nivel_validacion": "confirmada_web_oficial",
-   "ultima_comprobacion": "2026-12-16",
+   "ultima_comprobacion": "2027-01-01",
    "web_estado": "activa"
   },
   {
@@ -1085,7 +991,7 @@
     }
    ],
    "nivel_validacion": "confirmada_web_oficial",
-   "ultima_comprobacion": "2026-12-16",
+   "ultima_comprobacion": "2027-01-01",
    "web_estado": "activa"
   },
   {
@@ -1110,7 +1016,7 @@
     }
    ],
    "nivel_validacion": "confirmada_web_oficial",
-   "ultima_comprobacion": "2026-12-16",
+   "ultima_comprobacion": "2027-01-01",
    "web_estado": "activa"
   },
   {
@@ -1135,7 +1041,7 @@
     }
    ],
    "nivel_validacion": "confirmada_web_oficial",
-   "ultima_comprobacion": "2026-12-16",
+   "ultima_comprobacion": "2027-01-01",
    "web_estado": "activa"
   },
   {
@@ -1238,7 +1144,7 @@
     }
    ],
    "nivel_validacion": "confirmada_web_oficial",
-   "ultima_comprobacion": "2026-12-16",
+   "ultima_comprobacion": "2027-01-01",
    "web_estado": "activa"
   },
   {
@@ -1268,7 +1174,7 @@
    ],
    "nivel_validacion": "confirmada_web_oficial",
    "ultima_comprobacion": "2026-12-02",
-   "web_estado": "caida",
+   "web_estado": "activa_sin_fecha",
    "ultimo_intento_tecnico": "2026-12-16"
   },
   {
@@ -1301,7 +1207,7 @@
     }
    ],
    "nivel_validacion": "confirmada_web_oficial",
-   "ultima_comprobacion": "2026-12-16",
+   "ultima_comprobacion": "2027-01-01",
    "web_estado": "activa"
   },
   {
@@ -1330,7 +1236,7 @@
     }
    ],
    "nivel_validacion": "confirmada_web_oficial",
-   "ultima_comprobacion": "2026-12-16",
+   "ultima_comprobacion": "2027-01-01",
    "web_estado": "activa"
   },
   {
@@ -1355,7 +1261,7 @@
     }
    ],
    "nivel_validacion": "confirmada_web_oficial",
-   "ultima_comprobacion": "2026-12-16",
+   "ultima_comprobacion": "2027-01-01",
    "web_estado": "activa"
   },
   {
@@ -1381,8 +1287,8 @@
    ],
    "nivel_validacion": "confirmada_web_oficial",
    "ultima_comprobacion": "2026-10-16",
-   "web_estado": "activa_sin_fecha",
-   "ultimo_intento_tecnico": "2026-12-02"
+   "web_estado": "caida",
+   "ultimo_intento_tecnico": "2027-01-01"
   },
   {
    "id": "ce73c3dfd6d3",
@@ -1406,7 +1312,7 @@
     }
    ],
    "nivel_validacion": "confirmada_web_oficial",
-   "ultima_comprobacion": "2026-12-16",
+   "ultima_comprobacion": "2027-01-01",
    "web_estado": "activa"
   },
   {
@@ -1432,7 +1338,8 @@
    ],
    "nivel_validacion": "confirmada_web_oficial",
    "ultima_comprobacion": "2026-12-16",
-   "web_estado": "activa"
+   "web_estado": "caida",
+   "ultimo_intento_tecnico": "2027-01-01"
   },
   {
    "id": "0440fe8b482a",
@@ -1484,7 +1391,7 @@
     }
    ],
    "nivel_validacion": "confirmada_web_oficial",
-   "ultima_comprobacion": "2026-12-16",
+   "ultima_comprobacion": "2027-01-01",
    "web_estado": "activa"
   },
   {
@@ -1514,7 +1421,7 @@
    ],
    "nivel_validacion": "confirmada_web_oficial",
    "ultima_comprobacion": "2026-12-16",
-   "web_estado": "activa"
+   "web_estado": "activa_sin_fecha"
   },
   {
    "id": "8611726fc489",
@@ -1538,7 +1445,7 @@
     }
    ],
    "nivel_validacion": "confirmada_web_oficial",
-   "ultima_comprobacion": "2026-12-16",
+   "ultima_comprobacion": "2027-01-01",
    "web_estado": "activa"
   },
   {
@@ -1568,7 +1475,7 @@
    ],
    "nivel_validacion": "confirmada_web_oficial",
    "ultima_comprobacion": "2026-12-16",
-   "web_estado": "activa"
+   "web_estado": "activa_sin_fecha"
   },
   {
    "id": "3ba612cc16e0",
@@ -1596,7 +1503,7 @@
     }
    ],
    "nivel_validacion": "confirmada_web_oficial",
-   "ultima_comprobacion": "2026-12-16",
+   "ultima_comprobacion": "2027-01-01",
    "web_estado": "activa"
   },
   {
@@ -1693,7 +1600,7 @@
     }
    ],
    "nivel_validacion": "confirmada_web_oficial",
-   "ultima_comprobacion": "2026-12-16",
+   "ultima_comprobacion": "2027-01-01",
    "web_estado": "activa"
   },
   {
@@ -1718,7 +1625,7 @@
     }
    ],
    "nivel_validacion": "confirmada_web_oficial",
-   "ultima_comprobacion": "2026-12-16",
+   "ultima_comprobacion": "2027-01-01",
    "web_estado": "activa"
   },
   {
@@ -1743,7 +1650,7 @@
     }
    ],
    "nivel_validacion": "confirmada_web_oficial",
-   "ultima_comprobacion": "2026-12-16",
+   "ultima_comprobacion": "2027-01-01",
    "web_estado": "activa"
   },
   {
@@ -1768,7 +1675,7 @@
     }
    ],
    "nivel_validacion": "confirmada_web_oficial",
-   "ultima_comprobacion": "2026-12-16",
+   "ultima_comprobacion": "2027-01-01",
    "web_estado": "activa",
    "ultimo_intento_tecnico": "2026-11-01"
   },
@@ -1798,7 +1705,7 @@
     }
    ],
    "nivel_validacion": "confirmada_web_oficial",
-   "ultima_comprobacion": "2026-12-16",
+   "ultima_comprobacion": "2027-01-01",
    "web_estado": "activa"
   },
   {
@@ -1873,7 +1780,7 @@
    "nivel_validacion": "confirmada_web_oficial",
    "ultima_comprobacion": "2026-10-16",
    "web_estado": "caida",
-   "ultimo_intento_tecnico": "2026-12-16"
+   "ultimo_intento_tecnico": "2027-01-01"
   },
   {
    "id": "94ea6c513e39",
@@ -1898,8 +1805,8 @@
    ],
    "nivel_validacion": "confirmada_web_oficial",
    "ultima_comprobacion": "2026-11-01",
-   "ultimo_intento_tecnico": "2026-11-16",
-   "web_estado": "activa_sin_fecha"
+   "ultimo_intento_tecnico": "2027-01-01",
+   "web_estado": "caida"
   },
   {
    "id": "eac721352092",
@@ -1923,7 +1830,7 @@
     }
    ],
    "nivel_validacion": "confirmada_web_oficial",
-   "ultima_comprobacion": "2026-12-16",
+   "ultima_comprobacion": "2027-01-01",
    "web_estado": "activa"
   },
   {
@@ -1948,7 +1855,7 @@
     }
    ],
    "nivel_validacion": "confirmada_web_oficial",
-   "ultima_comprobacion": "2026-12-16",
+   "ultima_comprobacion": "2027-01-01",
    "web_estado": "activa"
   },
   {
@@ -1977,7 +1884,7 @@
     }
    ],
    "nivel_validacion": "confirmada_web_oficial",
-   "ultima_comprobacion": "2026-12-16",
+   "ultima_comprobacion": "2027-01-01",
    "web_estado": "activa"
   },
   {
@@ -2002,7 +1909,7 @@
     }
    ],
    "nivel_validacion": "confirmada_web_oficial",
-   "ultima_comprobacion": "2026-12-16",
+   "ultima_comprobacion": "2027-01-01",
    "web_estado": "activa"
   },
   {
@@ -2147,8 +2054,37 @@
     }
    ],
    "nivel_validacion": "confirmada_web_oficial",
-   "ultima_comprobacion": "2026-12-16",
+   "ultima_comprobacion": "2027-01-01",
    "web_estado": "activa"
+  },
+  {
+   "id": "62588eb6dce4",
+   "nombre": "EDP Rock ´n´ Roll Marathon Madrid",
+   "modalidad": "maraton",
+   "fecha": "2027-04-25",
+   "fecha_confirmada": true,
+   "ciudad": "Madrid",
+   "provincia": "Madrid",
+   "ccaa": "Comunidad de Madrid",
+   "lat": 40.4167754,
+   "lng": -3.7037902,
+   "precio": null,
+   "precio_texto": null,
+   "web_oficial": "https://rocknrollmadridrun.com/?lang=fr",
+   "ubicacion_aproximada": false,
+   "fuentes": [
+    {
+     "nombre": "carreraspopulares",
+     "url": "https://carreraspopulares.com/carrera/rock-n-roll-roll-marathon-madrid"
+    },
+    {
+     "nombre": "finishers",
+     "url": "https://www.finishers.com/event/madrid-marathon"
+    }
+   ],
+   "nivel_validacion": "confirmada_organizacion",
+   "ultima_comprobacion": "2027-01-01",
+   "web_estado": "activa_sin_fecha"
   },
   {
    "id": "52bcb325e544",
@@ -2172,7 +2108,7 @@
     }
    ],
    "nivel_validacion": "confirmada_web_oficial",
-   "ultima_comprobacion": "2026-12-16",
+   "ultima_comprobacion": "2027-01-01",
    "web_estado": "activa"
   },
   {
@@ -2197,7 +2133,7 @@
     }
    ],
    "nivel_validacion": "confirmada_web_oficial",
-   "ultima_comprobacion": "2026-12-16",
+   "ultima_comprobacion": "2027-01-01",
    "web_estado": "activa"
   },
   {
@@ -2222,7 +2158,7 @@
     }
    ],
    "nivel_validacion": "confirmada_web_oficial",
-   "ultima_comprobacion": "2026-12-16",
+   "ultima_comprobacion": "2027-01-01",
    "web_estado": "activa"
   },
   {
@@ -2384,7 +2320,7 @@
     }
    ],
    "nivel_validacion": "confirmada_web_oficial",
-   "ultima_comprobacion": "2026-12-16",
+   "ultima_comprobacion": "2027-01-01",
    "web_estado": "activa"
   },
   {
@@ -2486,7 +2422,7 @@
    ],
    "nivel_validacion": "confirmada_web_oficial",
    "ultima_comprobacion": "2026-12-16",
-   "web_estado": "activa"
+   "web_estado": "activa_sin_fecha"
   },
   {
    "id": "1abd3507c9ad",
@@ -2511,7 +2447,7 @@
    ],
    "nivel_validacion": "confirmada_web_oficial",
    "ultima_comprobacion": "2026-12-16",
-   "web_estado": "activa"
+   "web_estado": "activa_sin_fecha"
   },
   {
    "id": "844ead63cf39",
@@ -2539,7 +2475,7 @@
     }
    ],
    "nivel_validacion": "confirmada_web_oficial",
-   "ultima_comprobacion": "2026-12-16",
+   "ultima_comprobacion": "2027-01-01",
    "web_estado": "activa"
   },
   {
@@ -2564,7 +2500,7 @@
     }
    ],
    "nivel_validacion": "confirmada_web_oficial",
-   "ultima_comprobacion": "2026-12-16",
+   "ultima_comprobacion": "2027-01-01",
    "web_estado": "activa"
   },
   {
@@ -2589,7 +2525,7 @@
     }
    ],
    "nivel_validacion": "confirmada_web_oficial",
-   "ultima_comprobacion": "2026-12-16",
+   "ultima_comprobacion": "2027-01-01",
    "web_estado": "activa"
   },
   {
@@ -2618,7 +2554,7 @@
     }
    ],
    "nivel_validacion": "confirmada_web_oficial",
-   "ultima_comprobacion": "2026-12-16",
+   "ultima_comprobacion": "2027-01-01",
    "web_estado": "activa"
   },
   {
@@ -2643,7 +2579,7 @@
     }
    ],
    "nivel_validacion": "confirmada_web_oficial",
-   "ultima_comprobacion": "2026-12-16",
+   "ultima_comprobacion": "2027-01-01",
    "web_estado": "activa"
   },
   {
@@ -2669,7 +2605,8 @@
    ],
    "nivel_validacion": "confirmada_web_oficial",
    "ultima_comprobacion": "2026-11-01",
-   "web_estado": "activa_sin_fecha"
+   "web_estado": "caida",
+   "ultimo_intento_tecnico": "2027-01-01"
   },
   {
    "id": "c73b4ec15bd8",
@@ -2694,7 +2631,8 @@
    ],
    "nivel_validacion": "confirmada_web_oficial",
    "ultima_comprobacion": "2026-12-16",
-   "web_estado": "activa"
+   "web_estado": "caida",
+   "ultimo_intento_tecnico": "2027-01-01"
   },
   {
    "id": "ad837276ab39",
@@ -2719,7 +2657,8 @@
    ],
    "nivel_validacion": "confirmada_web_oficial",
    "ultima_comprobacion": "2026-12-16",
-   "web_estado": "activa"
+   "web_estado": "caida",
+   "ultimo_intento_tecnico": "2027-01-01"
   },
   {
    "id": "07f057401efd",
@@ -2809,6 +2748,30 @@
    "web_estado": "activa"
   },
   {
+   "id": "d7744ac1b7b9",
+   "nombre": "Infinitri Burriana Triathlon Festival - Triatlón media",
+   "modalidad": "triatlon_media",
+   "fecha": "2027-06-05",
+   "fecha_confirmada": true,
+   "ciudad": "Burriana",
+   "provincia": "Castellón",
+   "ccaa": "Comunitat Valenciana",
+   "lat": 39.8876912,
+   "lng": -0.0846321,
+   "precio": null,
+   "precio_texto": null,
+   "web_oficial": null,
+   "ubicacion_aproximada": false,
+   "fuentes": [
+    {
+     "nombre": "finishers",
+     "url": "https://www.finishers.com/event/infinitri-burriana-triathlon-festival"
+    }
+   ],
+   "nivel_validacion": "confirmada_organizacion",
+   "ultima_comprobacion": "2026-10-16"
+  },
+  {
    "id": "89e8c9f01454",
    "nombre": "Infinitri Burriana Triathlon Festival - Triatlón olímpico",
    "modalidad": "triatlon_olimpico",
@@ -2857,30 +2820,6 @@
    "ultima_comprobacion": "2026-10-16"
   },
   {
-   "id": "d7744ac1b7b9",
-   "nombre": "Infinitri Burriana Triathlon Festival - Triatlón media",
-   "modalidad": "triatlon_media",
-   "fecha": "2027-06-05",
-   "fecha_confirmada": true,
-   "ciudad": "Burriana",
-   "provincia": "Castellón",
-   "ccaa": "Comunitat Valenciana",
-   "lat": 39.8876912,
-   "lng": -0.0846321,
-   "precio": null,
-   "precio_texto": null,
-   "web_oficial": null,
-   "ubicacion_aproximada": false,
-   "fuentes": [
-    {
-     "nombre": "finishers",
-     "url": "https://www.finishers.com/event/infinitri-burriana-triathlon-festival"
-    }
-   ],
-   "nivel_validacion": "confirmada_organizacion",
-   "ultima_comprobacion": "2026-10-16"
-  },
-  {
    "id": "0afd15c8eeca",
    "nombre": "Desafío Bizkaia",
    "modalidad": "obstaculos",
@@ -2906,7 +2845,7 @@
     }
    ],
    "nivel_validacion": "confirmada_web_oficial",
-   "ultima_comprobacion": "2026-12-16",
+   "ultima_comprobacion": "2027-01-01",
    "web_estado": "activa"
   },
   {
@@ -2935,7 +2874,7 @@
     }
    ],
    "nivel_validacion": "confirmada_web_oficial",
-   "ultima_comprobacion": "2026-12-16",
+   "ultima_comprobacion": "2027-01-01",
    "web_estado": "activa"
   },
   {
@@ -2961,7 +2900,8 @@
    ],
    "nivel_validacion": "confirmada_web_oficial",
    "ultima_comprobacion": "2026-12-16",
-   "web_estado": "activa"
+   "web_estado": "caida",
+   "ultimo_intento_tecnico": "2027-01-01"
   },
   {
    "id": "adb07b6119ba",
@@ -3034,8 +2974,58 @@
    ],
    "nivel_validacion": "confirmada_web_oficial",
    "ultima_comprobacion": "2026-12-02",
-   "web_estado": "caida",
+   "web_estado": "activa_sin_fecha",
    "ultimo_intento_tecnico": "2026-12-16"
+  },
+  {
+   "id": "4176d24e5a01",
+   "nombre": "Carrera Niños sin Cáncer - 5K",
+   "modalidad": "5k",
+   "fecha": "2027-09-26",
+   "fecha_confirmada": true,
+   "ciudad": "Valdemorillo",
+   "provincia": "Madrid",
+   "ccaa": "Comunidad de Madrid",
+   "lat": 40.50064,
+   "lng": -4.0671,
+   "precio": null,
+   "precio_texto": null,
+   "web_oficial": "https://www.ninossincancer.es/",
+   "ubicacion_aproximada": false,
+   "fuentes": [
+    {
+     "nombre": "finishers",
+     "url": "https://www.finishers.com/event/carrera-ninos-sin-cancer"
+    }
+   ],
+   "nivel_validacion": "confirmada_web_oficial",
+   "ultima_comprobacion": "2027-01-01",
+   "web_estado": "activa"
+  },
+  {
+   "id": "972f63fff6d9",
+   "nombre": "Carrera Niños sin Cáncer - 10K",
+   "modalidad": "10k",
+   "fecha": "2027-09-26",
+   "fecha_confirmada": true,
+   "ciudad": "Valdemorillo",
+   "provincia": "Madrid",
+   "ccaa": "Comunidad de Madrid",
+   "lat": 40.50064,
+   "lng": -4.0671,
+   "precio": null,
+   "precio_texto": null,
+   "web_oficial": "https://www.ninossincancer.es/",
+   "ubicacion_aproximada": false,
+   "fuentes": [
+    {
+     "nombre": "finishers",
+     "url": "https://www.finishers.com/event/carrera-ninos-sin-cancer"
+    }
+   ],
+   "nivel_validacion": "confirmada_web_oficial",
+   "ultima_comprobacion": "2027-01-01",
+   "web_estado": "activa"
   },
   {
    "id": "d7928b55cea4",
@@ -3060,12 +3050,12 @@
    ],
    "nivel_validacion": "confirmada_web_oficial",
    "ultima_comprobacion": "2026-12-16",
-   "web_estado": "activa"
+   "web_estado": "activa_sin_fecha"
   },
   {
-   "id": "3f5a683a3fb3",
-   "nombre": "Marbella Half Marathon - 5K",
-   "modalidad": "5k",
+   "id": "89bbc1697dd4",
+   "nombre": "Marbella Half Marathon",
+   "modalidad": "medio_maraton",
    "fecha": "2027-10-03",
    "fecha_confirmada": true,
    "ciudad": "Marbella",
@@ -3088,9 +3078,9 @@
    "web_estado": "activa_sin_fecha"
   },
   {
-   "id": "89bbc1697dd4",
-   "nombre": "Marbella Half Marathon",
-   "modalidad": "medio_maraton",
+   "id": "3f5a683a3fb3",
+   "nombre": "Marbella Half Marathon - 5K",
+   "modalidad": "5k",
    "fecha": "2027-10-03",
    "fecha_confirmada": true,
    "ciudad": "Marbella",
@@ -3159,7 +3149,7 @@
     }
    ],
    "nivel_validacion": "confirmada_web_oficial",
-   "ultima_comprobacion": "2026-12-16",
+   "ultima_comprobacion": "2027-01-01",
    "web_estado": "activa"
   },
   {
@@ -3184,7 +3174,7 @@
     }
    ],
    "nivel_validacion": "confirmada_web_oficial",
-   "ultima_comprobacion": "2026-12-16",
+   "ultima_comprobacion": "2027-01-01",
    "web_estado": "activa"
   },
   {
@@ -3209,7 +3199,7 @@
     }
    ],
    "nivel_validacion": "confirmada_web_oficial",
-   "ultima_comprobacion": "2026-12-16",
+   "ultima_comprobacion": "2027-01-01",
    "web_estado": "activa"
   },
   {
@@ -3234,8 +3224,32 @@
     }
    ],
    "nivel_validacion": "confirmada_web_oficial",
-   "ultima_comprobacion": "2026-12-16",
+   "ultima_comprobacion": "2027-01-01",
    "web_estado": "activa"
+  },
+  {
+   "id": "f83535518f77",
+   "nombre": "Challenge Peguera Mallorca - Triatlón media",
+   "modalidad": "triatlon_media",
+   "fecha": "2027-10-16",
+   "fecha_confirmada": true,
+   "ciudad": "Peguera",
+   "provincia": "Barcelona",
+   "ccaa": "Cataluña",
+   "lat": 42.1602241,
+   "lng": 1.7719518,
+   "precio": null,
+   "precio_texto": null,
+   "web_oficial": null,
+   "ubicacion_aproximada": false,
+   "fuentes": [
+    {
+     "nombre": "finishers",
+     "url": "https://www.finishers.com/event/challenge-peguera-mallorca"
+    }
+   ],
+   "nivel_validacion": "confirmada_organizacion",
+   "ultima_comprobacion": "2027-01-01"
   },
   {
    "id": "2d79acb652b4",
@@ -3259,7 +3273,7 @@
     }
    ],
    "nivel_validacion": "confirmada_web_oficial",
-   "ultima_comprobacion": "2026-12-16",
+   "ultima_comprobacion": "2027-01-01",
    "web_estado": "activa"
   },
   {
@@ -3284,7 +3298,7 @@
     }
    ],
    "nivel_validacion": "confirmada_web_oficial",
-   "ultima_comprobacion": "2026-12-16",
+   "ultima_comprobacion": "2027-01-01",
    "web_estado": "activa"
   },
   {
@@ -3309,7 +3323,7 @@
     }
    ],
    "nivel_validacion": "confirmada_web_oficial",
-   "ultima_comprobacion": "2026-12-16",
+   "ultima_comprobacion": "2027-01-01",
    "web_estado": "activa"
   },
   {
@@ -3335,7 +3349,7 @@
    ],
    "nivel_validacion": "confirmada_web_oficial",
    "ultima_comprobacion": "2026-12-16",
-   "web_estado": "activa"
+   "web_estado": "activa_sin_fecha"
   },
   {
    "id": "a3a4ded84708",
@@ -3360,7 +3374,7 @@
    ],
    "nivel_validacion": "confirmada_web_oficial",
    "ultima_comprobacion": "2026-12-16",
-   "web_estado": "activa"
+   "web_estado": "activa_sin_fecha"
   },
   {
    "id": "572b9f60e815",
@@ -3385,7 +3399,8 @@
    ],
    "nivel_validacion": "confirmada_web_oficial",
    "ultima_comprobacion": "2026-12-16",
-   "web_estado": "activa"
+   "web_estado": "caida",
+   "ultimo_intento_tecnico": "2027-01-01"
   },
   {
    "id": "8b4f1cf053a0",
@@ -3410,6 +3425,32 @@
    ],
    "nivel_validacion": "confirmada_web_oficial",
    "ultima_comprobacion": "2026-12-16",
+   "web_estado": "caida",
+   "ultimo_intento_tecnico": "2027-01-01"
+  },
+  {
+   "id": "33d0b18ffbc1",
+   "nombre": "15 km Donostia - San Sebastián - 5K",
+   "modalidad": "5k",
+   "fecha": "2027-10-24",
+   "fecha_confirmada": true,
+   "ciudad": "Saint-Sébastien",
+   "provincia": "Gipuzkoa",
+   "ccaa": "País Vasco",
+   "lat": 43.318334,
+   "lng": -1.9812313,
+   "precio": null,
+   "precio_texto": null,
+   "web_oficial": "https://15ksansebastian.com/",
+   "ubicacion_aproximada": false,
+   "fuentes": [
+    {
+     "nombre": "finishers",
+     "url": "https://www.finishers.com/event/15-km-de-san-sebastian"
+    }
+   ],
+   "nivel_validacion": "confirmada_web_oficial",
+   "ultima_comprobacion": "2027-01-01",
    "web_estado": "activa"
   },
   {
@@ -3459,32 +3500,132 @@
     }
    ],
    "nivel_validacion": "confirmada_web_oficial",
-   "ultima_comprobacion": "2026-12-16",
+   "ultima_comprobacion": "2027-01-01",
    "web_estado": "activa"
   },
   {
-   "id": "d09592199b29",
-   "nombre": "Valencia Marathon - Media maratón",
+   "id": "aa5c6879dcb1",
+   "nombre": "Seville Half Marathon",
    "modalidad": "medio_maraton",
-   "fecha": "2027-12-05",
+   "fecha": "2027-11-28",
    "fecha_confirmada": true,
-   "ciudad": "Valencia",
-   "provincia": "Valencia",
-   "ccaa": "Comunitat Valenciana",
-   "lat": 39.4699075,
-   "lng": -0.3762881,
+   "ciudad": "Seville",
+   "provincia": "Sevilla",
+   "ccaa": "Andalucía",
+   "lat": 37.3890924,
+   "lng": -5.9844589,
    "precio": null,
    "precio_texto": null,
-   "web_oficial": "https://www.valenciaciudaddelrunning.com/maraton/maraton/",
+   "web_oficial": "https://www.mediomaratondesevilla.es/",
    "ubicacion_aproximada": false,
    "fuentes": [
     {
      "nombre": "finishers",
-     "url": "https://www.finishers.com/event/valencia-marathon"
+     "url": "https://www.finishers.com/event/seville-half-marathon"
+    }
+   ],
+   "nivel_validacion": "confirmada_organizacion",
+   "ultima_comprobacion": "2027-01-01",
+   "web_estado": "activa_sin_fecha"
+  },
+  {
+   "id": "911e2ec4c567",
+   "nombre": "Lanzarote Marathon - 5K",
+   "modalidad": "5k",
+   "fecha": "2027-12-02",
+   "fecha_confirmada": true,
+   "ciudad": "Costa Teguise",
+   "provincia": "Las Palmas",
+   "ccaa": "Canarias",
+   "lat": 28.9981141,
+   "lng": -13.4929633,
+   "precio": null,
+   "precio_texto": null,
+   "web_oficial": "https://www.lanzaroteinternationalmarathon.com/",
+   "ubicacion_aproximada": false,
+   "fuentes": [
+    {
+     "nombre": "finishers",
+     "url": "https://www.finishers.com/event/lanzarote-marathon"
     }
    ],
    "nivel_validacion": "confirmada_web_oficial",
-   "ultima_comprobacion": "2026-12-16",
+   "ultima_comprobacion": "2027-01-01",
+   "web_estado": "activa"
+  },
+  {
+   "id": "e33bd1e13540",
+   "nombre": "Lanzarote Marathon - 10K",
+   "modalidad": "10k",
+   "fecha": "2027-12-02",
+   "fecha_confirmada": true,
+   "ciudad": "Costa Teguise",
+   "provincia": "Las Palmas",
+   "ccaa": "Canarias",
+   "lat": 28.9981141,
+   "lng": -13.4929633,
+   "precio": null,
+   "precio_texto": null,
+   "web_oficial": "https://www.lanzaroteinternationalmarathon.com/",
+   "ubicacion_aproximada": false,
+   "fuentes": [
+    {
+     "nombre": "finishers",
+     "url": "https://www.finishers.com/event/lanzarote-marathon"
+    }
+   ],
+   "nivel_validacion": "confirmada_web_oficial",
+   "ultima_comprobacion": "2027-01-01",
+   "web_estado": "activa"
+  },
+  {
+   "id": "b61c973f53a7",
+   "nombre": "Lanzarote Marathon - Media maratón",
+   "modalidad": "medio_maraton",
+   "fecha": "2027-12-02",
+   "fecha_confirmada": true,
+   "ciudad": "Costa Teguise",
+   "provincia": "Las Palmas",
+   "ccaa": "Canarias",
+   "lat": 28.9981141,
+   "lng": -13.4929633,
+   "precio": null,
+   "precio_texto": null,
+   "web_oficial": "https://www.lanzaroteinternationalmarathon.com/",
+   "ubicacion_aproximada": false,
+   "fuentes": [
+    {
+     "nombre": "finishers",
+     "url": "https://www.finishers.com/event/lanzarote-marathon"
+    }
+   ],
+   "nivel_validacion": "confirmada_web_oficial",
+   "ultima_comprobacion": "2027-01-01",
+   "web_estado": "activa"
+  },
+  {
+   "id": "bdda9521395e",
+   "nombre": "Lanzarote Marathon",
+   "modalidad": "maraton",
+   "fecha": "2027-12-02",
+   "fecha_confirmada": true,
+   "ciudad": "Costa Teguise",
+   "provincia": "Las Palmas",
+   "ccaa": "Canarias",
+   "lat": 28.9981141,
+   "lng": -13.4929633,
+   "precio": null,
+   "precio_texto": null,
+   "web_oficial": "https://www.lanzaroteinternationalmarathon.com/",
+   "ubicacion_aproximada": false,
+   "fuentes": [
+    {
+     "nombre": "finishers",
+     "url": "https://www.finishers.com/event/lanzarote-marathon"
+    }
+   ],
+   "nivel_validacion": "confirmada_web_oficial",
+   "ultima_comprobacion": "2027-01-01",
    "web_estado": "activa"
   },
   {
@@ -3509,32 +3650,32 @@
     }
    ],
    "nivel_validacion": "confirmada_web_oficial",
-   "ultima_comprobacion": "2026-12-16",
+   "ultima_comprobacion": "2027-01-01",
    "web_estado": "activa"
   },
   {
-   "id": "942286e41239",
-   "nombre": "Carrera de las Ciudades Barcelone - 5K",
-   "modalidad": "5k",
-   "fecha": "2027-12-12",
+   "id": "d09592199b29",
+   "nombre": "Valencia Marathon - Media maratón",
+   "modalidad": "medio_maraton",
+   "fecha": "2027-12-05",
    "fecha_confirmada": true,
-   "ciudad": "Barcelona",
-   "provincia": "Barcelona",
-   "ccaa": "Cataluña",
-   "lat": 41.3850639,
-   "lng": 2.1734035,
+   "ciudad": "Valencia",
+   "provincia": "Valencia",
+   "ccaa": "Comunitat Valenciana",
+   "lat": 39.4699075,
+   "lng": -0.3762881,
    "precio": null,
    "precio_texto": null,
-   "web_oficial": "https://carreracancerpancreas.es/cursa-barcelona/",
+   "web_oficial": "https://www.valenciaciudaddelrunning.com/maraton/maraton/",
    "ubicacion_aproximada": false,
    "fuentes": [
     {
      "nombre": "finishers",
-     "url": "https://www.finishers.com/event/carrera-de-las-ciudades-barcelone"
+     "url": "https://www.finishers.com/event/valencia-marathon"
     }
    ],
    "nivel_validacion": "confirmada_web_oficial",
-   "ultima_comprobacion": "2026-12-16",
+   "ultima_comprobacion": "2027-01-01",
    "web_estado": "activa"
   },
   {
@@ -3560,7 +3701,34 @@
    ],
    "nivel_validacion": "confirmada_web_oficial",
    "ultima_comprobacion": "2026-12-16",
-   "web_estado": "activa"
+   "web_estado": "caida",
+   "ultimo_intento_tecnico": "2027-01-01"
+  },
+  {
+   "id": "942286e41239",
+   "nombre": "Carrera de las Ciudades Barcelone - 5K",
+   "modalidad": "5k",
+   "fecha": "2027-12-12",
+   "fecha_confirmada": true,
+   "ciudad": "Barcelona",
+   "provincia": "Barcelona",
+   "ccaa": "Cataluña",
+   "lat": 41.3850639,
+   "lng": 2.1734035,
+   "precio": null,
+   "precio_texto": null,
+   "web_oficial": "https://carreracancerpancreas.es/cursa-barcelona/",
+   "ubicacion_aproximada": false,
+   "fuentes": [
+    {
+     "nombre": "finishers",
+     "url": "https://www.finishers.com/event/carrera-de-las-ciudades-barcelone"
+    }
+   ],
+   "nivel_validacion": "confirmada_web_oficial",
+   "ultima_comprobacion": "2026-12-16",
+   "web_estado": "caida",
+   "ultimo_intento_tecnico": "2027-01-01"
   },
   {
    "id": "f3c0573ace14",
@@ -3584,7 +3752,7 @@
     }
    ],
    "nivel_validacion": "confirmada_web_oficial",
-   "ultima_comprobacion": "2026-12-16",
+   "ultima_comprobacion": "2027-01-01",
    "web_estado": "activa"
   },
   {
@@ -3614,6 +3782,57 @@
    ],
    "nivel_validacion": "confirmada_web_oficial",
    "ultima_comprobacion": "2026-12-16",
+   "web_estado": "caida",
+   "ultimo_intento_tecnico": "2027-01-01"
+  },
+  {
+   "id": "17adc090bac8",
+   "nombre": "Media Maraton Alcoy Unión Alcoyana Seguros - 10K",
+   "modalidad": "10k",
+   "fecha": "2027-12-14",
+   "fecha_confirmada": true,
+   "ciudad": "Alcoy",
+   "provincia": "Alicante",
+   "ccaa": "Comunitat Valenciana",
+   "lat": 38.6987066,
+   "lng": -0.4810937,
+   "precio": null,
+   "precio_texto": null,
+   "web_oficial": "https://www.mitjamaratoalcoi.com/",
+   "ubicacion_aproximada": false,
+   "fuentes": [
+    {
+     "nombre": "finishers",
+     "url": "https://www.finishers.com/event/media-maraton-alcoy-union-alcoyana-seguros"
+    }
+   ],
+   "nivel_validacion": "confirmada_web_oficial",
+   "ultima_comprobacion": "2027-01-01",
+   "web_estado": "activa"
+  },
+  {
+   "id": "fdbebd0545db",
+   "nombre": "Media Maraton Alcoy Unión Alcoyana Seguros",
+   "modalidad": "medio_maraton",
+   "fecha": "2027-12-14",
+   "fecha_confirmada": true,
+   "ciudad": "Alcoy",
+   "provincia": "Alicante",
+   "ccaa": "Comunitat Valenciana",
+   "lat": 38.6987066,
+   "lng": -0.4810937,
+   "precio": null,
+   "precio_texto": null,
+   "web_oficial": "https://www.mitjamaratoalcoi.com/",
+   "ubicacion_aproximada": false,
+   "fuentes": [
+    {
+     "nombre": "finishers",
+     "url": "https://www.finishers.com/event/media-maraton-alcoy-union-alcoyana-seguros"
+    }
+   ],
+   "nivel_validacion": "confirmada_web_oficial",
+   "ultima_comprobacion": "2027-01-01",
    "web_estado": "activa"
   }
  ]
